@@ -1,16 +1,16 @@
 {
- "fetched": "2026-11-28T21:26:48+00:00",
+ "fetched": "2026-11-29T21:29:37+00:00",
  "counts": {
-  "raw": 240,
-  "deduped": 232,
+  "raw": 256,
+  "deduped": 245,
   "byTier": {
    "1": 44,
-   "2": 128,
+   "2": 141,
    "3": 60
   }
  },
  "slimByTier": {
-  "1": 26,
+  "1": 27,
   "2": 35,
   "3": 30
  },
@@ -21,19 +21,6 @@
   }
  ],
  "items": [
-  {
-   "source": "BBC Gossip",
-   "tier": 1,
-   "kind": "rumour",
-   "title": "Man Utd plotting Toney move - Monday's gossip",
-   "link": "https://www.bbc.co.uk/sport/football/articles/ck053nyl6399o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-11-22T21:04:15+00:00",
-   "watch": [
-    "Man United",
-    "PSG"
-   ],
-   "summary": "Manchester United eye move for Al-Ahli striker Ivan Toney, Fulham hold contract talks with Calvin Bassey and PSG could step up pursuit of Eli Junior Kroupi."
-  },
   {
    "source": "BBC Gossip",
    "tier": 1,
@@ -101,568 +88,658 @@
     "Liverpool",
     "Man United"
    ],
-   "also": [
-    "BBC Sport"
-   ],
    "summary": "Manchester United may lose the chance to sign Nico Paz without Champions League qualification, Arsenal also want the Como midfielder and Liverpool eye Lamine Camara."
   },
   {
-   "source": "Sky Transfers",
+   "source": "BBC Gossip",
    "tier": 1,
    "kind": "rumour",
-   "title": "What went wrong for Alonso's Chelsea at Forest?",
-   "link": "https://www.skysports.com/football/news/11095/13617391/xabi-alonso-called-for-chelsea-to-get-back-to-fundamentals-before-slipping-to-new-low-at-nottingham-forest",
-   "published": "2026-11-27T23:40:00+00:00",
+   "title": "Chelsea eye Estevao swap with Barca - Sunday's gossip",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6jre5ypznleo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-11-28T21:26:08+00:00",
    "watch": [
+    "Barcelona",
     "Chelsea"
    ],
-   "summary": "Xabi Alonso called for his Chelsea side to get back to the fundamentals before kick-off - and then watched on as they were outworked and outclassed on their way to a miserable 3-2 defeat at Nottingham Forest."
+   "summary": "Chelsea want to swap Estevao Willian for Barcelona's Fermin Lopez, Aston Villa might terminate Alejandro Garnacho's loan, Fulham are trying to hold on to Calvin Bassey, plus more."
   },
   {
    "source": "Sky Transfers",
    "tier": 1,
    "kind": "rumour",
-   "title": "Championship highlights and round-up: West Ham win as Birmingham lose",
-   "link": "https://www.skysports.com/football/west-ham-united-vs-stoke-city/live/560712",
-   "published": "2026-11-28T10:54:00+00:00",
-   "watch": [],
-   "summary": ""
-  },
-  {
-   "source": "Sky Transfers",
-   "tier": 1,
-   "kind": "rumour",
-   "title": "Merson: Chelsea must beat Palace, but are the players behind Alonso?",
-   "link": "https://www.skysports.com/football/news/11095/13617492/chelsea-must-beat-crystal-palace-but-are-the-players-behind-under-fire-boss-xabi-alonso-asks-paul-merson",
-   "published": "2026-11-28T13:31:00+00:00",
+   "title": "Points shared in entertaining Merseyside derby",
+   "link": "https://www.skysports.com/watch/video/13617950/everton-1-1-liverpool-premier-league-highlights",
+   "published": "2026-11-29T14:06:00+00:00",
    "watch": [
-    "Chelsea"
+    "Liverpool"
    ],
-   "summary": "Crystal Palace's Premier League visit to Stamford Bridge on Wednesday is one of the biggest matches Chelsea have had for a long time, according to Sky Sports' Paul Merson."
+   "summary": "FREE TO WATCH: Highlights from Everton’s match against Liverpool in the Premier League."
   },
   {
    "source": "Sky Transfers",
    "tier": 1,
    "kind": "rumour",
-   "title": "'They're in trouble' - Merse reacts to Brentford's FOUR goals at Man Utd",
-   "link": "https://www.skysports.com/watch/video/13617579/manchester-utd-vs-brentford-paul-merson-reacts-to-both-goals-from-the-visitors",
-   "published": "2026-11-28T15:37:00+00:00",
-   "watch": [
-    "Man United"
-   ],
-   "summary": "Paul Merson reacts to all FOUR goals as Manchester United are beaten 4-0 in Mauricio Pochettino's first game in charge at Old Trafford."
-  },
-  {
-   "source": "Sky Transfers",
-   "tier": 1,
-   "kind": "rumour",
-   "title": "Parker gets first West Ham win to end winless run vs Stoke",
-   "link": "https://www.skysports.com/football/west-ham-united-vs-stoke-city/report/560712",
-   "published": "2026-11-28T16:45:00+00:00",
-   "watch": [],
-   "summary": "West Ham overcame the worrying loss of talisman Jarrod Bowen to beat Stoke 1-0 at the London Stadium and record their first win under new manager Scott Parker."
-  },
-  {
-   "source": "Sky Transfers",
-   "tier": 1,
-   "kind": "rumour",
-   "title": "Leeds climb into top six with dominant Coventry win",
-   "link": "https://www.skysports.com/football/leeds-united-vs-coventry-city/report/559560",
-   "published": "2026-11-28T16:50:00+00:00",
-   "watch": [],
-   "summary": "Leeds' European push continued in a dominant 3-0 victory over Coventry."
-  },
-  {
-   "source": "Sky Transfers",
-   "tier": 1,
-   "kind": "rumour",
-   "title": "Poch suffers nightmare Old Trafford debut as brilliant Brentford pile on misery",
-   "link": "https://www.skysports.com/football/manchester-united-vs-brentford/report/559561",
-   "published": "2026-11-28T17:00:00+00:00",
-   "watch": [
-    "Man United"
-   ],
-   "also": [
-    "Sky Sports"
-   ],
-   "summary": "Manchester United sank to another frightening low in Mauricio Pochettino's first home game in charge, thrashed 4-0 by Champions League-chasing Brentford at Old Trafford."
-  },
-  {
-   "source": "Sky Transfers",
-   "tier": 1,
-   "kind": "rumour",
-   "title": "Leeds in control as win over Coventry see Farke's side move to sixth",
-   "link": "https://www.skysports.com/watch/video/13617660/leeds-3-0-coventry-premier-league-highlights",
-   "published": "2026-11-28T17:09:00+00:00",
-   "watch": [],
-   "summary": "FREE TO WATCH: Highlights from the Premier League match between Leeds United and Coventry City."
-  },
-  {
-   "source": "Sky Transfers",
-   "tier": 1,
-   "kind": "rumour",
-   "title": "Brentford thump Man Utd for FOUR to condemn Poch to Old Trafford debut defeat",
-   "link": "https://www.skysports.com/watch/video/13617677/manchester-united-0-4-brentford-premier-league-highlights",
-   "published": "2026-11-28T17:13:00+00:00",
-   "watch": [
-    "Man United"
-   ],
-   "summary": "FREE TO WATCH: Highlights from Manchester United’s match against Brentford in the Premier League."
-  },
-  {
-   "source": "Sky Transfers",
-   "tier": 1,
-   "kind": "rumour",
-   "title": "'Not fit to wear the shirt!' - Poch leads Man Utd players in lap of angry Old Trafford",
-   "link": "https://www.skysports.com/watch/video/13617679/mauricio-pochettino-leads-man-utd-players-in-lap-of-old-trafford-after-4-0-brentford-defeat-not-fit-to-wear-the-shirt",
-   "published": "2026-11-28T17:14:00+00:00",
-   "watch": [
-    "Man United"
-   ],
-   "summary": "Mauricio Pochettino led his players in a lap of an Old Trafford as fans sang: 'You're not fit to wear the shirt' after Brentford's 4-0 win over Manchester United in the Premier League."
-  },
-  {
-   "source": "Sky Transfers",
-   "tier": 1,
-   "kind": "rumour",
-   "title": "90+9! Naderi scores late winner as Rangers move top",
-   "link": "https://www.skysports.com/football/rangers-vs-falkirk/report/558421",
-   "published": "2026-11-28T17:20:00+00:00",
-   "watch": [],
-   "also": [
-    "Sky Sports"
-   ],
-   "summary": "Ryan Naderi's last-gasp penalty gave Rangers their 10th straight Premiership win as they stormed to the top of the table."
-  },
-  {
-   "source": "Sky Transfers",
-   "tier": 1,
-   "kind": "rumour",
-   "title": "Man Utd latest: Pochettino says club must 'accept reality' over relegation",
-   "link": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "published": "2026-11-28T17:30:00+00:00",
-   "watch": [
-    "Man United"
-   ],
-   "summary": ""
-  },
-  {
-   "source": "Sky Transfers",
-   "tier": 1,
-   "kind": "rumour",
-   "title": "Leeds latest: Farke's incredible record one year on from back three switch",
-   "link": "https://www.skysports.com/football/live-blog/11095/13353569/leeds-united-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "published": "2026-11-28T17:30:00+00:00",
-   "watch": [],
-   "summary": ""
-  },
-  {
-   "source": "Sky Transfers",
-   "tier": 1,
-   "kind": "rumour",
-   "title": "Pochettino admits Man Utd job is tougher than he expected",
-   "link": "https://www.skysports.com/football/news/11095/13617771/mauricio-pochettino-admits-manchester-united-job-tougher-than-expected-after-second-successive-4-0-premier-league-thrashing",
-   "published": "2026-11-28T19:00:00+00:00",
-   "watch": [
-    "Man United"
-   ],
-   "also": [
-    "Sky Sports"
-   ],
-   "summary": "Manchester United boss Mauricio Pochettino has admitted the job he faces at Old Trafford is \"tougher than expected\" after a humiliating 4-0 defeat to Brentford left his side facing another difficult week."
-  },
-  {
-   "source": "Sky Transfers",
-   "tier": 1,
-   "kind": "rumour",
-   "title": "Bayern struggle without Kane as Kimmich sent off in Hamburg draw",
-   "link": "https://www.skysports.com/football/live-blog/11095/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
-   "published": "2026-11-28T19:01:00+00:00",
-   "watch": [
-    "Bayern"
-   ],
-   "also": [
-    "Sky Sports"
-   ],
-   "summary": ""
-  },
-  {
-   "source": "Sky Transfers",
-   "tier": 1,
-   "kind": "rumour",
-   "title": "West Ham latest: Injured Bowen to have scan on Sunday, reveals Parker",
-   "link": "https://www.skysports.com/football/live-blog/11095/13210475/west-ham-latest-news",
-   "published": "2026-11-28T19:15:00+00:00",
-   "watch": [],
-   "summary": ""
-  },
-  {
-   "source": "Sky Transfers",
-   "tier": 1,
-   "kind": "rumour",
-   "title": "Ipswich twice fight back in exciting draw with Villa",
-   "link": "https://www.skysports.com/football/ipswich-town-vs-aston-villa/report/559559",
-   "published": "2026-11-28T19:30:00+00:00",
-   "watch": [],
-   "also": [
-    "Sky Sports"
-   ],
-   "summary": "Ipswich came from behind twice to pick up a 2-2 draw with Aston Villa, who extended their run of unbeaten Premier League games to eight."
-  },
-  {
-   "source": "Sky Transfers",
-   "tier": 1,
-   "kind": "rumour",
-   "title": "Ipswich come from behind TWICE to share points with Villa",
-   "link": "https://www.skysports.com/watch/video/13617794/ipswich-town-2-2-aston-villa-premier-league-highlights",
-   "published": "2026-11-28T19:35:00+00:00",
-   "watch": [],
-   "also": [
-    "Sky Sports"
-   ],
-   "summary": "FREE TO WATCH: Highlights from the Premier League match between Ipswich Town and Aston Villa."
-  },
-  {
-   "source": "Sky Transfers",
-   "tier": 1,
-   "kind": "rumour",
-   "title": "Aston Villa latest: Villa heading in right direction, says Emery",
-   "link": "https://www.skysports.com/football/live-blog/11095/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "published": "2026-11-28T20:00:00+00:00",
-   "watch": [],
-   "summary": ""
-  },
-  {
-   "source": "Sky Transfers",
-   "tier": 1,
-   "kind": "rumour",
-   "title": "Ipswich latest: 'Best mentality in the PL' - O'Neil hails players after Villa comeback",
-   "link": "https://www.skysports.com/football/live-blog/11095/13279317/ipswich-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-   "published": "2026-11-28T20:00:00+00:00",
-   "watch": [],
-   "summary": ""
-  },
-  {
-   "source": "Guardian",
-   "tier": 2,
-   "kind": "news",
-   "title": "‘My Tottenham was born’: De Zerbi harks back to opening defeat for Sunderland return",
-   "link": "https://www.theguardian.com/football/2026/nov/27/roberto-de-zerbi-tottenham-sunderland",
-   "published": "2026-11-27T22:30:22+00:00",
+   "title": "Maddison scores direct from a corner as Spurs win at 10-man Sunderland",
+   "link": "https://www.skysports.com/football/sunderland-vs-tottenham-hotspur/report/559563",
+   "published": "2026-11-29T16:00:00+00:00",
    "watch": [
     "Tottenham"
    ],
-   "summary": "Spurs head coach intends to draw on last season’s traumaItalian praises club after Williams-Barnett signs contractTottenham’s trip to Sunderland takes Roberto De Zerbi back to the start. The Italian’s first game as the c"
+   "summary": "James Maddison's double, including a goal directly from a corner, gave Tottenham a 2-0 win at 10-man Sunderland to leave the Black Cats in the relegation zone."
   },
   {
-   "source": "Guardian",
-   "tier": 2,
-   "kind": "news",
-   "title": "Columbus Crew eliminate Messi and Inter Miami from MLS playoffs with stoppage-time strike",
-   "link": "https://www.theguardian.com/football/2026/nov/27/inter-miami-columbus-crew-mls-playoffs-lionel-messi",
-   "published": "2026-11-28T03:53:14+00:00",
+   "source": "Sky Transfers",
+   "tier": 1,
+   "kind": "rumour",
+   "title": "Brighton beaten again as Newcastle secure big win for Jaissle",
+   "link": "https://www.skysports.com/football/brighton-and-hove-albion-vs-newcastle-united/report/559555",
+   "published": "2026-11-29T16:00:00+00:00",
    "watch": [],
-   "summary": "Santiago Rodríguez strikes in stoppage time to seal winInter Miami fail to defend 2025 MLS Cup title.Messi retired internationally earlier this yearInter Miami’s quest to defend their MLS Cup title is over.The South Flor"
+   "summary": "High-flying Brighton suffered a second successive Premier League defeat as Harvey Barnes’ early penalty earned Newcastle a 1-0 success at the Amex Stadium."
   },
   {
-   "source": "Guardian",
-   "tier": 2,
-   "kind": "news",
-   "title": "The Renéessance is over but Arsenal’s chaotic cycle will go on without further change | Suzanne Wrack",
-   "link": "https://www.theguardian.com/football/2026/nov/28/renee-slegers-arsenal-womens-super-league",
-   "published": "2026-11-28T08:00:33+00:00",
+   "source": "Sky Transfers",
+   "tier": 1,
+   "kind": "rumour",
+   "title": "Maddison double gives Spurs win over 10-man Sunderland",
+   "link": "https://www.skysports.com/watch/video/13618024/sunderland-0-2-spurs-premier-league-highlights",
+   "published": "2026-11-29T16:09:00+00:00",
+   "watch": [
+    "Tottenham"
+   ],
+   "summary": "FREE TO WATCH: Highlights from Sunderland’s match against highlights in the Premier League."
+  },
+  {
+   "source": "Sky Transfers",
+   "tier": 1,
+   "kind": "rumour",
+   "title": "Important win for Newcastle as Brighton's unbeaten home record ends",
+   "link": "https://www.skysports.com/watch/video/13618031/brighton-0-1-newcastle-premier-league-highlights",
+   "published": "2026-11-29T16:14:00+00:00",
+   "watch": [],
+   "summary": "FREE TO WATCH: Highlights from the Premier League match between Brighton and Newcastle United."
+  },
+  {
+   "source": "Sky Transfers",
+   "tier": 1,
+   "kind": "rumour",
+   "title": "Hull hold on for all three points at Palace",
+   "link": "https://www.skysports.com/watch/video/13618041/crystal-palace-2-3-hull-premier-league-highlights",
+   "published": "2026-11-29T16:26:00+00:00",
+   "watch": [],
+   "summary": "FREE TO WATCH: Highlights from the Premier League match between Crystal Palace and Hull City."
+  },
+  {
+   "source": "Sky Transfers",
+   "tier": 1,
+   "kind": "rumour",
+   "title": "Bournemouth defeat Fulham to claim eleventh win in a row despite late red",
+   "link": "https://www.skysports.com/watch/video/13618046/fulham-1-2-bournemouth-premier-league-highlights",
+   "published": "2026-11-29T16:31:00+00:00",
+   "watch": [],
+   "summary": "FREE TO WATCH: Highlights from Fulham’s match against Bournemouth in the Premier League."
+  },
+  {
+   "source": "Sky Transfers",
+   "tier": 1,
+   "kind": "rumour",
+   "title": "McPake hits stunner as Hearts stop Celtic from reclaiming top spot",
+   "link": "https://www.skysports.com/football/hearts-vs-celtic/report/558419",
+   "published": "2026-11-29T16:50:00+00:00",
+   "watch": [
+    "Celtic"
+   ],
+   "also": [
+    "Sky Sports"
+   ],
+   "summary": "Celtic were unable to reclaim top spot in the Scottish Premiership as they were blown away by Hearts at Tynecastle Park."
+  },
+  {
+   "source": "Sky Transfers",
+   "tier": 1,
+   "kind": "rumour",
+   "title": "Spurs latest: Maddison admits corner goal in Sunderland win was 'fluky'",
+   "link": "https://www.skysports.com/football/live-blog/11095/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "published": "2026-11-29T17:30:00+00:00",
+   "watch": [
+    "Tottenham"
+   ],
+   "summary": ""
+  },
+  {
+   "source": "Sky Transfers",
+   "tier": 1,
+   "kind": "rumour",
+   "title": "Newcastle latest: Jaissle dismisses Hurzeler's time-wasting accusation",
+   "link": "https://www.skysports.com/football/live-blog/11095/13025496/newcastle-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "published": "2026-11-29T18:00:00+00:00",
+   "watch": [],
+   "summary": ""
+  },
+  {
+   "source": "Sky Transfers",
+   "tier": 1,
+   "kind": "rumour",
+   "title": "Man City denied late penalty by VAR in stormy draw with Arsenal",
+   "link": "https://www.skysports.com/football/arsenal-vs-manchester-city/report/559554",
+   "published": "2026-11-29T18:15:00+00:00",
+   "watch": [
+    "Arsenal",
+    "Man City"
+   ],
+   "also": [
+    "Sky Sports"
+   ],
+   "summary": "Manchester City were controversially denied a stoppage-time penalty in an incident-packed 2-2 draw with Premier League leaders Arsenal at the Emirates Stadium."
+  },
+  {
+   "source": "Sky Transfers",
+   "tier": 1,
+   "kind": "rumour",
+   "title": "'Shocker', 'Disgrace', 'Unbelievable' - Pundits analyse VAR penalty controversy",
+   "link": "https://www.skysports.com/football/news/11095/13618120/man-city-denied-by-shocking-var-decision-over-handball-in-thrilling-draw-at-arsenal",
+   "published": "2026-11-29T18:29:00+00:00",
+   "watch": [
+    "Arsenal",
+    "Man City"
+   ],
+   "also": [
+    "Sky Sports"
+   ],
+   "summary": "Manchester City were denied by a \"shocking\" stoppage-time VAR decision over handball in their 2-2 draw with Arsenal."
+  },
+  {
+   "source": "Sky Transfers",
+   "tier": 1,
+   "kind": "rumour",
+   "title": "Should Man City have been awarded a penalty?",
+   "link": "https://www.skysports.com/watch/video/13618123/pen-appeal-j-gvardiol-arsenal-2-2-manchester-city",
+   "published": "2026-11-29T18:35:00+00:00",
+   "watch": [
+    "Arsenal",
+    "Man City"
+   ],
+   "also": [
+    "Sky Sports"
+   ],
+   "summary": "Man City were denied a penalty as VAR deemed that Viktor Gyokeres had his arms in a natural position after Josko Gvardiol's stoppage time shot was blocked by the Arsenal striker."
+  },
+  {
+   "source": "Sky Transfers",
+   "tier": 1,
+   "kind": "rumour",
+   "title": "Arsenal rescue draw vs Man City in controversy-packed game",
+   "link": "https://www.skysports.com/watch/video/13618142/arsenal-2-2-man-city-premier-league-highlights",
+   "published": "2026-11-29T18:53:00+00:00",
+   "watch": [
+    "Arsenal",
+    "Man City"
+   ],
+   "also": [
+    "Sky Sports"
+   ],
+   "summary": "FREE TO WATCH: Highlights from the Premier League match between Arsenal and Manchester City."
+  },
+  {
+   "source": "Sky Transfers",
+   "tier": 1,
+   "kind": "rumour",
+   "title": "Liverpool remain in transition as Maddison's magic helping Spurs revival",
+   "link": "https://www.skysports.com/football/news/11095/13618057/liverpool-remain-in-transition-as-magic-james-maddison-keeps-spurs-moving-upwards-premier-league-hits-and-misses",
+   "published": "2026-11-29T19:00:00+00:00",
+   "watch": [
+    "Liverpool",
+    "Tottenham"
+   ],
+   "also": [
+    "Sky Sports"
+   ],
+   "summary": ""
+  },
+  {
+   "source": "Sky Transfers",
+   "tier": 1,
+   "kind": "rumour",
+   "title": "Man City latest: Club to demand 'full explanation' over refereeing calls against Arsenal",
+   "link": "https://www.skysports.com/football/live-blog/11095/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "published": "2026-11-29T19:15:00+00:00",
+   "watch": [
+    "Arsenal",
+    "Man City"
+   ],
+   "summary": ""
+  },
+  {
+   "source": "Sky Transfers",
+   "tier": 1,
+   "kind": "rumour",
+   "title": "Arsenal latest: The ball hit my hip - Timber on his equaliser",
+   "link": "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "published": "2026-11-29T19:15:00+00:00",
    "watch": [
     "Arsenal"
    ],
-   "summary": "Renée Slegers’ exit, 18 months on from European glory, was inevitable but much of the blame lies with those higher upThe Renéessance is over. Three down, how many more to go? The exit of Arsenal manager, Renée Slegers, 1"
+   "summary": ""
+  },
+  {
+   "source": "Sky Transfers",
+   "tier": 1,
+   "kind": "rumour",
+   "title": "Celtic 'not good enough' as O'Neill left fuming by penalty call in Hearts defeat",
+   "link": "https://www.skysports.com/football/news/11095/13618137/martin-oneill-fuming-by-penalty-decision-in-celtics-3-1-loss-vs-hearts-but-neil-lennon-insists-hoops-not-good-enough",
+   "published": "2026-11-29T19:45:00+00:00",
+   "watch": [
+    "Celtic"
+   ],
+   "also": [
+    "Sky Sports"
+   ],
+   "summary": "\"Bottom line is they weren't good enough.\""
+  },
+  {
+   "source": "Sky Transfers",
+   "tier": 1,
+   "kind": "rumour",
+   "title": "Transfer Centre LIVE! Wright wants Arsenal to make signing of significance in January",
+   "link": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
+   "published": "2026-11-29T20:00:00+00:00",
+   "watch": [
+    "Arsenal"
+   ],
+   "summary": ""
+  },
+  {
+   "source": "Sky Transfers",
+   "tier": 1,
+   "kind": "rumour",
+   "title": "Man Utd latest: Keane questions if players are 'up for the fight'",
+   "link": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "published": "2026-11-29T20:05:00+00:00",
+   "watch": [
+    "Man United"
+   ],
+   "summary": ""
+  },
+  {
+   "source": "BBC Gossip",
+   "tier": 1,
+   "kind": "rumour",
+   "title": "Richarlison on Man Utd's radar for January - Monday's gossip",
+   "link": "https://www.bbc.co.uk/sport/football/articles/ck5y1vne89pro?at_medium=RSS&at_campaign=rss",
+   "published": "2026-11-29T21:16:24+00:00",
+   "watch": [
+    "Chelsea",
+    "Man United"
+   ],
+   "also": [
+    "BBC Sport"
+   ],
+   "summary": "Manchester United target Richarlison in January, Chelsea do not want Alejandro Garnacho to return from Aston Villa and three Serie A clubs are eyeing Joshua Zirkzee."
   },
   {
    "source": "Guardian",
    "tier": 2,
    "kind": "news",
-   "title": "Basque to the future: Andoni Iraola fired up for first Merseyside derby",
-   "link": "https://www.theguardian.com/football/2026/nov/28/andoni-iraola-first-merseyside-derby-liverpool-everton-premier-league",
-   "published": "2026-11-28T08:00:34+00:00",
+   "title": "Ramsey and Wilshere reunite to see Luton and Oxford deliver breathless draw",
+   "link": "https://www.theguardian.com/football/2026/nov/29/jack-wilshere-aaron-ramsey-luton-oxford-league-one",
+   "published": "2026-11-29T07:55:03+00:00",
+   "watch": [
+    "Arsenal"
+   ],
+   "summary": "Former teammates turned rival managers are making their mark, but a striker older than both sealed pointJack Wilshere and Aaron Ramsey were keen to divert the attention away from themselves in the buildup to Saturday’s c"
+  },
+  {
+   "source": "Guardian",
+   "tier": 2,
+   "kind": "news",
+   "title": "Swansea soar to take south Wales derby spoils and leave Cardiff flagging",
+   "link": "https://www.theguardian.com/football/2026/nov/29/swansea-cardiff-championship-match-report",
+   "published": "2026-11-29T14:05:34+00:00",
+   "watch": [],
+   "summary": "Swansea claimed the south Wales derby bragging rights with a 3-0 win over Cardiff to return to the Championship playoff places. Joseph Opoku, the Cardiff-born captain Ben Cabango and Zan Vipotnik were on target as Swanse"
+  },
+  {
+   "source": "Guardian",
+   "tier": 2,
+   "kind": "news",
+   "title": "Police called to Manchester United’s training ground after fan protest",
+   "link": "https://www.theguardian.com/football/2026/nov/29/police-called-manchester-united-training-ground-fan-protest",
+   "published": "2026-11-29T15:20:07+00:00",
+   "watch": [
+    "Man United"
+   ],
+   "summary": "GMP called to Carrington training complex on SundayNo arrests after protest ‘passed peacefully and dispersed’Police were called to attend a protest outside Manchester United’s training ground on Sunday, but no arrests we"
+  },
+  {
+   "source": "Guardian",
+   "tier": 2,
+   "kind": "news",
+   "title": "Iraola frustrated by Liverpool’s lack of ‘sharpness’ in derby draw with Everton",
+   "link": "https://www.theguardian.com/football/2026/nov/29/liverpool-everton-andoni-iraola-david-moyes-merseyside-derby-premier-league",
+   "published": "2026-11-29T15:54:34+00:00",
    "watch": [
     "Liverpool"
    ],
-   "summary": "Liverpool head coach sees parallels with Athletic v Sociedad derby as he comes up against his old foe David Moyes“I haven’t lived this derby,” Andoni Iraola acknowledged, and yet he already feels it. A former Athletic Bi"
-  },
-  {
-   "source": "Guardian",
-   "tier": 2,
-   "kind": "news",
-   "title": "Jørgen Strand Larsen: ‘Dad and I have been best mates since I was a kid – that’s not going to change’",
-   "link": "https://www.theguardian.com/football/2026/nov/28/jorgen-strand-larsen-cancer-crystal-place-father-norway",
-   "published": "2026-11-28T12:15:28+00:00",
-   "watch": [],
-   "summary": "Striker determined to raise prostate cancer awareness after father, who scored goals for fun at amateur level in Norway, received terminal diagnosisIt is a fresh Friday afternoon at Selhurst Park and, after posing for a "
-  },
-  {
-   "source": "Guardian",
-   "tier": 2,
-   "kind": "news",
-   "title": "Ashley Cole holds talks with Bristol Rovers for first management job in England",
-   "link": "https://www.theguardian.com/football/2026/nov/28/ashley-cole-bristol-rovers-manager-steve-evans-league-two",
-   "published": "2026-11-28T15:29:35+00:00",
-   "watch": [],
-   "summary": "Steve Evans on the brink after 3-1 home defeatSwansea poised to appoint Freyr AlexanderssonAshley Cole is in talks with Bristol Rovers about taking his first management job in England, with Steve Evans on the brink of be"
+   "summary": "Liverpool head coach says draw ‘not a good point for us’David Moyes pleased with ‘a committed performance’Andoni Iraola lamented a lack of “cleanness and sharpness” from Liverpool as their impressive recent run came to a"
   },
   {
    "source": "Sky Sports",
    "tier": 2,
    "kind": "news",
-   "title": "Kilmarnock ease fears with thumping win at fellow strugglers St Mirren",
-   "link": "https://www.skysports.com/football/st-mirren-vs-kilmarnock/report/558422",
-   "published": "2026-11-28T16:50:00+00:00",
+   "title": "Wodhooh beats the boys in Hatton's Grace Hurdle",
+   "link": "https://www.skysports.com/racing/news/12040/13618025/wodhooh-beats-the-boys-in-hattons-grace-hurdle",
+   "published": "2026-11-29T16:05:00+00:00",
    "watch": [],
-   "summary": "Kilmarnock eased their relegation fears with a big 4-1 win over fellow strugglers St Mirren in Paisley."
+   "summary": "The prolific Wodhooh showed once again she is more than a match for the boys when running out a convincing winner of the BAR 1 Betting Hatton’s Grace Hurdle at Fairyhouse."
   },
   {
    "source": "Sky Sports",
    "tier": 2,
    "kind": "news",
-   "title": "Campbell gets hat-trick as St Johnstone rout Dundee Utd",
-   "link": "https://www.skysports.com/football/dundee-united-vs-st-johnstone/report/558418",
-   "published": "2026-11-28T16:50:00+00:00",
+   "title": "Opening lap carnage! Lindblad obliterates marker board as Hamilton passes Leclerc",
+   "link": "https://www.skysports.com/watch/video/13618022/qatar-gp-russell-holds-lead-as-hamilton-passes-leclerc-on-opening-lap",
+   "published": "2026-11-29T16:08:00+00:00",
    "watch": [],
-   "summary": "St Johnstone ran riot against Dundee United, hitting a magnificent seven goals to set a new record for their highest-ever win at Tannadice."
+   "summary": "George Russell holds the lead on the opening lap of the Qatar GP, as Lewis Hamilton gets past Charles Leclerc."
+  },
+  {
+   "source": "Guardian",
+   "tier": 2,
+   "kind": "news",
+   "title": "Brillliant Bournemouth make it 11 wins in a row after Kluivert strikes at Fulham",
+   "link": "https://www.theguardian.com/football/2026/nov/29/fulham-bournemouth-premier-league-match-report",
+   "published": "2026-11-29T16:17:21+00:00",
+   "watch": [
+    "Real Madrid"
+   ],
+   "summary": "Marco Rose knows his Bournemouth side will get “no trophy” for being Europe’s most in-form side after they extended their winning run to 11 in all competitions with victory at Fulham.That, combined with Real Madrid’s def"
+  },
+  {
+   "source": "Guardian",
+   "tier": 2,
+   "kind": "news",
+   "title": "McBurnie on target again for Hull to give Crystal Palace and Frank sinking feeling",
+   "link": "https://www.theguardian.com/football/2026/nov/29/crystal-palace-hull-premier-league-match-report",
+   "published": "2026-11-29T16:17:49+00:00",
+   "watch": [],
+   "summary": "A match that began in autumn sunshine ended in wintry darkness and you don’t need the mind of a poet to see a message for Crystal Palace there. After conceding three goals to a promoted side for the third time this seaso"
+  },
+  {
+   "source": "Guardian",
+   "tier": 2,
+   "kind": "news",
+   "title": "Maddison scores direct from a corner as Tottenham win at 10-man Sunderland",
+   "link": "https://www.theguardian.com/football/2026/nov/29/sunderland-tottenham-premier-league-match-report",
+   "published": "2026-11-29T16:23:49+00:00",
+   "watch": [
+    "Tottenham"
+   ],
+   "summary": "Once again, this fixture proved synonymous with suffering and sadness. The only difference was that, this time, Tottenham were the team inflicting the wounds.Almost eight months on from Roberto De Zerbi’s first game in c"
+  },
+  {
+   "source": "Guardian",
+   "tier": 2,
+   "kind": "news",
+   "title": "Newcastle hold on after Barnes’s early penalty and bring Brighton back down to earth",
+   "link": "https://www.theguardian.com/football/2026/nov/29/brighton-newcastle-premier-league-match-report",
+   "published": "2026-11-29T16:25:20+00:00",
+   "watch": [],
+   "summary": "Another defeat for Brighton. Their dream sequence is grinding to a halt. A resetting of targets is in order, fantasies of a title challenge slipping from reality. Champions League football next season remains very much o"
   },
   {
    "source": "Sky Sports",
    "tier": 2,
    "kind": "news",
-   "title": "Frick wins first match at Pittodrie as Aberdeen beat Dundee",
-   "link": "https://www.skysports.com/football/aberdeen-vs-dundee/report/558417",
-   "published": "2026-11-28T16:50:00+00:00",
+   "title": "'Nervous' O'Sullivan has world title dream after winning UK Championship opener",
+   "link": "https://www.skysports.com/snooker/news/12040/13618047/ronnie-osullivan-wins-uk-championship-snooker-opener-against-jack-lisowski-at-york-barbican",
+   "published": "2026-11-29T16:32:00+00:00",
    "watch": [],
-   "summary": "New Aberdeen boss Mario Frick made a winning Pittodrie debut as they beat Dundee 2-0 in an entertaining game played in awful conditions."
-  },
-  {
-   "source": "Guardian",
-   "tier": 2,
-   "kind": "news",
-   "title": "Sean Longstaff double fires Leeds past overwhelmed Coventry",
-   "link": "https://www.theguardian.com/football/2026/nov/28/leeds-coventry-premier-league-match-report",
-   "published": "2026-11-28T16:54:51+00:00",
-   "watch": [],
-   "summary": "Leeds are becoming the poster boys of evolutionary progress in the Premier League. In their second season back in the top flight, they sit sixth after almost a third of the season, having made light work of a meek Covent"
-  },
-  {
-   "source": "BBC Sport",
-   "tier": 2,
-   "kind": "news",
-   "title": "Europe-chasing Leeds can 'dream big' - Farke",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cwdr1k85kgexo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-11-28T17:23:45+00:00",
-   "watch": [],
-   "summary": "Leeds United manager Daniel Farke post match reaction as his side got a strong three goal win to keep in the hunt for European football for the first time since 2003."
-  },
-  {
-   "source": "Guardian",
-   "tier": 2,
-   "kind": "news",
-   "title": "Championship roundup: West Ham end winless run but lose Bowen to injury",
-   "link": "https://www.theguardian.com/football/2026/nov/28/championship-roundup-norwichs-clement-sent-off-in-bad-tempered-preston-draw",
-   "published": "2026-11-28T17:32:46+00:00",
-   "watch": [],
-   "summary": "Hammers beat Stoke 1-0 as Jarrod Bowen limps offWolves held 0-0 at Lincoln; Birmingham 2-4 Bolton West Ham overcame the worrying loss of their talisman Jarrod Bowen to beat Stoke 1-0 at the London Stadium and record thei"
-  },
-  {
-   "source": "BBC Sport",
-   "tier": 2,
-   "kind": "news",
-   "title": "Difficult to be positive after Brentford loss - Pochettino",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cmlyd70nd775o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-11-28T17:42:12+00:00",
-   "watch": [
-    "Man United"
-   ],
-   "summary": "Manchester United Mauricio Pochettino says it is \"difficult to be positive\" after their four-goal home thrashing at the hands of Brentford, but that \"it is only a matter of time\" before things improve for the club."
-  },
-  {
-   "source": "BBC Sport",
-   "tier": 2,
-   "kind": "news",
-   "title": "Lampard credits high-flying Leeds after 3-0 loss",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cm36gj95y3kgo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-11-28T17:45:10+00:00",
-   "watch": [],
-   "summary": "Coventry City head coach Frank Lampard post match reaction to his sides disappointing loss to Leeds United that leaves them three points above the drop with the clubs below them still to play."
-  },
-  {
-   "source": "BBC Sport",
-   "tier": 2,
-   "kind": "news",
-   "title": "4-0 win over Man Utd a 'surreal' feeling - Andrews",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cq36gj9x0kn9o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-11-28T17:49:50+00:00",
-   "watch": [
-    "Man United"
-   ],
-   "summary": "Brentford head coach Keith Andrews is full of praise for his side after their massive 4-0 win at Old Trafford, highlighting their mentality to \"block out the noise\" and focus on their performance."
-  },
-  {
-   "source": "Guardian",
-   "tier": 2,
-   "kind": "news",
-   "title": "Manchester United need it to be their darkest hour to avoid the unthinkable | Jonathan Wilson",
-   "link": "https://www.theguardian.com/football/2026/nov/28/manchester-united-mauricio-pochettino-brentford-relegation-threat",
-   "published": "2026-11-28T18:44:38+00:00",
-   "watch": [
-    "Man United"
-   ],
-   "summary": "Mauricio Pochettino desperately needs a breakthrough at Manchester United as the threat of relegation growsPresented with a fresh start, there is little fans can do other than hope. A great roar greeted Mauricio Pochetti"
-  },
-  {
-   "source": "BBC Sport",
-   "tier": 2,
-   "kind": "news",
-   "title": "From jeers to European dreams - how Farke transformed Leeds",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c60rk07wp22vo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-11-28T18:51:44+00:00",
-   "watch": [],
-   "summary": "Leeds United fans are starting to dream of Europe after climbing to sixth in the Premier League - but what is behind the Whites' rise under boss Daniel Farke?"
+   "summary": "Ronnie O'Sullivan admitted he was \"nervous\" ahead of his 6-4 victory over Jack Lisowski at the UK Championship, but is now targeting another World Championship win."
   },
   {
    "source": "Sky Sports",
    "tier": 2,
    "kind": "news",
-   "title": "Qatar Grand Prix - Qualifying Highlights",
-   "link": "https://www.skysports.com/watch/video/13617781/qatar-grand-prix-qualifying-highlights",
-   "published": "2026-11-28T19:13:00+00:00",
+   "title": "Hamilton confused by pit call as Leclerc gets a slow stop!",
+   "link": "https://www.skysports.com/watch/video/13618048/qatar-gp-more-disaster-lewis-hamilton-confused-by-pit-call-as-charles-leclerc-gets-a-slow-stop",
+   "published": "2026-11-29T16:34:00+00:00",
    "watch": [],
-   "summary": "Highlights from qualifying at the 2026 Qatar Grand Prix."
+   "summary": "Lewis Hamilton was left confused after Ferrari stayed out during the VSC, followed by more disaster as Charles Leclerc got a slow stop in the pits."
   },
   {
    "source": "Sky Sports",
    "tier": 2,
    "kind": "news",
-   "title": "All Blacks dismantle England in Nations Championship",
-   "link": "https://www.skysports.com/rugby-union/england-vs-new-zealand/report/111703",
-   "published": "2026-11-28T19:15:00+00:00",
+   "title": "How Russell lost Qatar lead as team struggled to remove debris",
+   "link": "https://www.skysports.com/watch/video/13618064/qatar-gp-george-russell-loses-lead-after-team-struggle-to-remove-debris-from-car",
+   "published": "2026-11-29T16:58:00+00:00",
    "watch": [],
-   "summary": "New Zealand bounced back from their record 25-point defeat to England to stun Steve Borthwick's charges a week on with a 26-8 Nations Championship victory at Allianz Stadium Twickenham."
-  },
-  {
-   "source": "BBC Sport",
-   "tier": 2,
-   "kind": "news",
-   "title": "A defence fit for relegation - no Man Utd honeymoon for Pochettino",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cq62pz0ew2kno?at_medium=RSS&at_campaign=rss",
-   "published": "2026-11-28T19:36:59+00:00",
-   "watch": [
-    "Man United"
-   ],
-   "summary": "Mauricio Pochettino has suffered a nightmare start as Manchester United manager, conceding 10 goals in three matches. Is there a way out of this mess for the club?"
+   "summary": "George Russell was forced to pit during the Qatar GP so the Mercedes team could remove debris stuck in his car."
   },
   {
    "source": "Guardian",
    "tier": 2,
    "kind": "news",
-   "title": "Davis earns Ipswich vital point as they recover twice to draw with Aston Villa",
-   "link": "https://www.theguardian.com/football/2026/nov/28/ipswich-aston-villa-premier-league-match-report",
-   "published": "2026-11-28T19:37:19+00:00",
-   "watch": [],
-   "summary": "Aston Villa’s winless run extended to seven matches after Ipswich produced a spirited second-half display to fight back for an entertaining 2-2 draw at Portman Road.Villa deservedly went in front twice through Alysson an"
-  },
-  {
-   "source": "BBC Sport",
-   "tier": 2,
-   "kind": "news",
-   "title": "Brentford aim for 'special things' after ending 89-year Old Trafford wait",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cm782446d9n6o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-11-28T19:39:15+00:00",
+   "title": "McPake’s stunner helps Hearts gain revenge on dismal weekend for Celtic",
+   "link": "https://www.theguardian.com/football/2026/nov/29/hearts-celtic-scottish-premiership-match-report",
+   "published": "2026-11-29T16:59:37+00:00",
    "watch": [
-    "Man United"
+    "Celtic"
    ],
-   "summary": "Brentford have set their sights on Europe after ending 89-year wait for away victory against Manchester United."
-  },
-  {
-   "source": "BBC Sport",
-   "tier": 2,
-   "kind": "news",
-   "title": "Lens striker Sima scores five goals in 38 minutes",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cw05399rqzqvo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-11-28T19:56:58+00:00",
-   "watch": [],
-   "summary": "Abdallah Sima becomes the first the first player to score five goals in a game in Europe’s big five leagues since 2018 as Lens beat Angers in Ligue 1."
-  },
-  {
-   "source": "Guardian",
-   "tier": 2,
-   "kind": "news",
-   "title": "European football: Kimmich red card for hair pull in goalless draw caps Bayern’s bad week",
-   "link": "https://www.theguardian.com/football/2026/nov/28/european-football-hamburg-bayern-munich-lazio-inter-real-madrid-psg",
-   "published": "2026-11-28T19:59:41+00:00",
-   "watch": [
-    "Bayern",
-    "Dortmund"
-   ],
-   "summary": "Munich captain sent off in 0-0 at HamburgLazio beat Torino to maintain Serie A title charge Bayern Munich were held to a scoreless draw at Hamburg in the Bundesliga on Saturday, with their captain, Joshua Kimmich, sent o"
+   "summary": "Hearts and their supporters had waited six long months for this. Only a trophy win for the Edinburgh club at the expense of Celtic may exorcise ghosts from May, when the 2025-26 season concluded in agonising ­fashion for"
   },
   {
    "source": "Sky Sports",
    "tier": 2,
    "kind": "news",
-   "title": "Motherwell seal comfortable win over Hibernian to climb out of bottom two",
-   "link": "https://www.skysports.com/football/motherwell-vs-hibernian/report/558420",
-   "published": "2026-11-28T20:00:00+00:00",
+   "title": "Antonelli offers to give Russell win",
+   "link": "https://www.skysports.com/watch/video/13618082/qatar-gp-kimi-antonelli-offers-to-give-win-to-george-russell-in-wholesome-gesture",
+   "published": "2026-11-29T17:32:00+00:00",
    "watch": [],
-   "summary": "Motherwell leapfrogged visitors Hibernian and moved out of the relegation play-off position in the Scottish Premiership as they secured an impressive 3-0 victory over the Edinburgh side at Fir Park."
+   "summary": "Kimi Antonelli offered to hand over his win to George Russell, although Mercedes advised against it due to Russell's time deficit."
   },
   {
-   "source": "BBC Sport",
+   "source": "Sky Sports",
    "tier": 2,
    "kind": "news",
-   "title": "Ipswich and Villa extend winless runs with draw",
-   "link": "https://www.bbc.co.uk/sport/football/videos/c65y1ee1qzx7o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-11-28T20:00:03+00:00",
+   "title": "Antonelli wins Qatar GP after damage scuppers Russell",
+   "link": "https://www.skysports.com/f1/news/12040/13617913/qatar-gp-kimi-antonelli-wins-after-george-russell-slowed-by-debris-and-damage-on-mercedes-car-in-lusail-race",
+   "published": "2026-11-29T17:40:00+00:00",
    "watch": [],
-   "summary": "Ipswich hold Aston Villa to a draw in their Premier League clash, leaving the Tractor Boys six games without a win while Villa have yet to take victory in seven."
-  },
-  {
-   "source": "BBC Sport",
-   "tier": 2,
-   "kind": "news",
-   "title": "Longstaff scores twice as Leeds stay in hunt for Europe",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cq5y1pn7j72ro?at_medium=RSS&at_campaign=rss",
-   "published": "2026-11-28T20:00:12+00:00",
-   "watch": [],
-   "summary": "Sean Longstaff scores two goals and sets up another as Leeds United cruises past Coventry City to boost their hopes of playing European football next season."
-  },
-  {
-   "source": "BBC Sport",
-   "tier": 2,
-   "kind": "news",
-   "title": "Pochettino's Man Utd in crisis after Brentford battering",
-   "link": "https://www.bbc.co.uk/sport/football/videos/ckj05yl2lzgmo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-11-28T20:00:15+00:00",
-   "watch": [
-    "Man United"
-   ],
-   "summary": "Manchester United lose back-to-back league games by four goals after being thumped by Brentford in Mauricio Pochettino's first Premier League game in charge at Old Trafford."
+   "summary": "World champion Kimi Antonelli claimed a fortuitous victory over George Russell in the Qatar Grand Prix after damage from debris slowed his Mercedes team-mate's car."
   },
   {
    "source": "Guardian",
    "tier": 2,
    "kind": "news",
-   "title": "City and co all huffing and puffing to keep pace with the Arsenal title juggernaut | Jonathan Wilson",
-   "link": "https://www.theguardian.com/football/2026/nov/28/city-and-co-all-huffing-and-puffing-to-keep-pace-with-the-arsenal-title-juggernaut",
-   "published": "2026-11-28T20:00:48+00:00",
+   "title": "European football: Raphinha scores hat-trick as five-star Barcelona thrash Deportivo",
+   "link": "https://www.theguardian.com/football/2026/nov/29/european-football-barcelona-deportivo-juventus-como-napoli-dortmund",
+   "published": "2026-11-29T17:42:42+00:00",
+   "watch": [
+    "Atlético",
+    "Barcelona"
+   ],
+   "summary": "Barcelona move five points clear at La Liga summitNapoli’s faltering season continues against SassuoloRaphinha hit a ⁠second-half hat-trick as Barcelona crushed ⁠Deportivo A ⁠Coruña ​5-1 at Riazor on Sunday ⁠to move five"
+  },
+  {
+   "source": "Sky Sports",
+   "tier": 2,
+   "kind": "news",
+   "title": "99-yard TD to start the game! Stadium erupts as Vikings score from kickoff",
+   "link": "https://www.skysports.com/watch/video/13618108/incredible-start-myles-price-takes-opening-kick-all-the-way-for-minnesota-vikings-td",
+   "published": "2026-11-29T18:11:00+00:00",
+   "watch": [],
+   "summary": "What a start! Myles Price takes the opening kick ALL THE WAY for a Minnesota Vikings TD vs Atlanta Falcons."
+  },
+  {
+   "source": "Guardian",
+   "tier": 2,
+   "kind": "news",
+   "title": "Timber earns Arsenal dramatic draw with Manchester City before late VAR controversy",
+   "link": "https://www.theguardian.com/football/2026/nov/29/arsenal-manchester-city-premier-league-match-report",
+   "published": "2026-11-29T18:54:34+00:00",
    "watch": [
     "Arsenal",
-    "Liverpool"
+    "Man City"
    ],
-   "summary": "Recent wobbles aside, Mikel Arteta’s supreme side are widening the gap to Liverpool, Brighton and Sunday’s vexed rivalsTwo draws in a row. Three draws and a shootout defeat in their past eight games. Three of their past "
+   "summary": "Manchester City are not in the best position to talk about injustice. Their breaches of more than 100 of the Premier League’s financial rules have seen to that. They continue to await the result of their appeal against t"
   },
   {
    "source": "Sky Sports",
    "tier": 2,
    "kind": "news",
-   "title": "Camara given Qatar GP three-place grid drop for impeding Bortoleto",
-   "link": "https://www.skysports.com/f1/live-blog/12040/13617474/f1-qatar-gp-qualifying-and-final-practice-updates-results-stream-and-highlights-from-formula-1-race-weekend-in-doha",
-   "published": "2026-11-28T20:30:00+00:00",
+   "title": "France beat Springboks in epic Nations Championship final",
+   "link": "https://www.skysports.com/rugby-union/france-vs-south-africa/report/111705",
+   "published": "2026-11-29T19:00:00+00:00",
+   "watch": [],
+   "summary": "A Theo Attissogbe try in the final play of an epic contest saw France beat South Africa 40-34 and clinch the inaugural Nations Championship title at Allianz Stadium Twickenham."
+  },
+  {
+   "source": "BBC Sport",
+   "tier": 2,
+   "kind": "news",
+   "title": "Newcastle earn needed win against high-flying Brighton",
+   "link": "https://www.bbc.co.uk/sport/football/videos/c6kg7jljrl4eo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-11-29T19:59:57+00:00",
+   "watch": [],
+   "summary": "Newcastle earn their first victory in four games in a resolute performance against Brighton, inflicting the Seagulls' first home defeat of the season and their second league loss in a row."
+  },
+  {
+   "source": "BBC Sport",
+   "tier": 2,
+   "kind": "news",
+   "title": "Hull hold off late Palace push for back-to-back wins",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cm9q8yzyx54po?at_medium=RSS&at_campaign=rss",
+   "published": "2026-11-29T20:00:02+00:00",
+   "watch": [],
+   "summary": "Hull City survive a late scare from Crystal Palace to earn back-to-back league wins and spoil Thomas Frank's first home league game in charge."
+  },
+  {
+   "source": "BBC Sport",
+   "tier": 2,
+   "kind": "news",
+   "title": "Bournemouth continue incredible run with win at Fulham",
+   "link": "https://www.bbc.co.uk/sport/football/videos/c6808dzdny75o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-11-29T20:00:05+00:00",
+   "watch": [],
+   "summary": "Bournemouth extend their Premier League win streak to six games following tight affair against Fulham, with substitute Justin Kluivert scoring the winner before seeing red."
+  },
+  {
+   "source": "BBC Sport",
+   "tier": 2,
+   "kind": "news",
+   "title": "Maddison stars in Spurs victory over 10-man Sunderland",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cmn0d262047zo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-11-29T20:00:07+00:00",
+   "watch": [
+    "Tottenham"
+   ],
+   "summary": "James Maddison scores twice, including a goal directly from a corner, as Spurs defeat a struggling Sunderland were down to10 men for much of the game following Thomas Meunier's straight red card."
+  },
+  {
+   "source": "BBC Sport",
+   "tier": 2,
+   "kind": "news",
+   "title": "Arsenal and Man City play out controversy-filled draw",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cwlym43dxnj7o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-11-29T20:00:10+00:00",
+   "watch": [
+    "Arsenal",
+    "Man City"
+   ],
+   "summary": "Jurrien Timber grabs a late equaliser for Arsenal as they share the spoils with Man City in match featuring VAR involvement in several key decisions."
+  },
+  {
+   "source": "BBC Sport",
+   "tier": 2,
+   "kind": "news",
+   "title": "Everton hold Liverpool in entertaining Merseyside derby",
+   "link": "https://www.bbc.co.uk/sport/football/videos/c52e8n9r7vrko?at_medium=RSS&at_campaign=rss",
+   "published": "2026-11-29T20:00:29+00:00",
+   "watch": [
+    "Liverpool"
+   ],
+   "summary": "Everton fight back after Dominik Szoboszlai gives Liverpool an early lead, putting on an impressive display at the Hill Dickinson Stadium to claim a well-earned point in another Merseyside derby spectacle."
+  },
+  {
+   "source": "BBC Sport",
+   "tier": 2,
+   "kind": "news",
+   "title": "Impressive Bournemouth emerging as Champions League contenders",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cq5y1p52em4po?at_medium=RSS&at_campaign=rss",
+   "published": "2026-11-29T20:00:30+00:00",
+   "watch": [],
+   "summary": "After beating Fulham to earn a sixth straight win in the Premier League, will Bournemouth disrupt the established order and qualify for the Champions League this season?"
+  },
+  {
+   "source": "BBC Sport",
+   "tier": 2,
+   "kind": "news",
+   "title": "Raphinha scores hat-trick in five-star Barcelona win",
+   "link": "https://www.bbc.co.uk/sport/football/videos/c804wgpyddzqo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-11-29T20:12:13+00:00",
+   "watch": [
+    "Barcelona",
+    "Real Madrid"
+   ],
+   "summary": "Raphinha stars for Barcelona as they thrash Deportivo in their La Liga clash, leaving Hansi Flick's side five points clear at the top of the table following Real Madrid's loss to Alaves."
+  },
+  {
+   "source": "BBC Sport",
+   "tier": 2,
+   "kind": "news",
+   "title": "Holders Celtic drawn with Motherwell in Scottish Cup",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cme39x1pp297o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-11-29T20:20:27+00:00",
+   "watch": [
+    "Celtic"
+   ],
+   "also": [],
+   "summary": "Holders Celtic are drawn away to Motherwell in one of two all-Premiership ties in the fourth round of the Scottish Cup."
+  },
+  {
+   "source": "BBC Sport",
+   "tier": 2,
+   "kind": "news",
+   "title": "Arsenal not at their best - but do they have realistic title rivals?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmq8l3xvp0vdo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-11-29T20:30:23+00:00",
+   "watch": [
+    "Arsenal",
+    "Man City"
+   ],
+   "summary": "BBC Sport looks at if there is still a title race following Arsenal's draw with Manchester City."
+  },
+  {
+   "source": "BBC Sport",
+   "tier": 2,
+   "kind": "news",
+   "title": "Blatant handball? Foul? Hair pull? - Man City fury in Arsenal draw",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c9m2j7nxg8kmo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-11-29T20:44:18+00:00",
+   "watch": [
+    "Arsenal",
+    "Man City"
+   ],
+   "summary": "Manchester City will make an official complaint about a number of key decisions in the loss to Arsenal. Were they right?"
+  },
+  {
+   "source": "Sky Sports",
+   "tier": 2,
+   "kind": "news",
+   "title": "'Why risk it?' - Hamilton defends Ferrari call to hold position",
+   "link": "https://www.skysports.com/f1/news/12040/13617919/lewis-hamilton-says-ferrari-made-right-call-on-holding-position-with-charles-leclerc-late-on-in-qatar-grand-prix",
+   "published": "2026-11-29T21:00:00+00:00",
+   "watch": [],
+   "summary": "Lewis Hamilton says Ferrari made \"the smartest decision\" to freeze the position of their cars for the final laps of the Qatar Grand Prix given recent incidents after Charles Leclerc finished on his tail for sixth place."
+  },
+  {
+   "source": "Sky Sports",
+   "tier": 2,
+   "kind": "news",
+   "title": "Racing Bulls pair Lawson, Lindblad to review Qatar GP contact",
+   "link": "https://www.skysports.com/f1/live-blog/12040/13617480/f1-qatar-gp-live-race-updates-results-stream-and-highlights-from-22nd-round-of-2026-formula-1-season-in-doha",
+   "published": "2026-11-29T21:00:00+00:00",
    "watch": [],
    "summary": ""
   },
@@ -670,51 +747,23 @@
    "source": "Sky Sports",
    "tier": 2,
    "kind": "news",
-   "title": "Dundee United 2-7 St Johnstone",
-   "link": "https://www.skysports.com/watch/video/13617822/dundee-united-2-7-st-johnstone-scottish-premiership-highlights",
-   "published": "2026-11-28T20:30:00+00:00",
+   "title": "Russell: I didn't want to be 'gifted' Qatar GP win from Antonelli",
+   "link": "https://www.skysports.com/f1/news/12040/13617922/george-russell-says-he-did-not-want-to-be-gifted-qatar-grand-prix-victory-from-kimi-antonelli-after-sustaining-massive-damage",
+   "published": "2026-11-29T21:15:00+00:00",
    "watch": [],
-   "summary": "Watch the highlights from the Scottish Premiership match between Dundee United and St Johnstone."
+   "summary": "George Russell says he didn't want victory at the Qatar Grand Prix to be \"gifted\" to him despite Kimi Antonelli offering to give up the win."
   },
   {
-   "source": "Sky Sports",
+   "source": "BBC Sport",
    "tier": 2,
    "kind": "news",
-   "title": "Aberdeen 2-0 Dundee",
-   "link": "https://www.skysports.com/watch/video/13617818/aberdeen-2-0-dundee-scottish-premiership-highlights",
-   "published": "2026-11-28T20:30:00+00:00",
-   "watch": [],
-   "summary": "Highlights from the Scottish Premiership match between Aberdeen and Dundee."
-  },
-  {
-   "source": "Sky Sports",
-   "tier": 2,
-   "kind": "news",
-   "title": "St Mirren 1-4 Kilmarnock",
-   "link": "https://www.skysports.com/watch/video/13617821/st-mirren-1-4-kilmarnock-scottish-premiership-highlights",
-   "published": "2026-11-28T20:30:00+00:00",
-   "watch": [],
-   "summary": "Highlights from the Scottish Premiership match between St Mirren and Kilmarnock."
-  },
-  {
-   "source": "Sky Sports",
-   "tier": 2,
-   "kind": "news",
-   "title": "Ferrari lament 'worst qualifying' of season",
-   "link": "https://www.skysports.com/f1/news/12040/13617468/qatar-gp-ferrari-boss-frederic-vasseur-laments-worst-qualifying-of-2026-formula-1-season-for-lewis-hamilton-and-charles-leclerc",
-   "published": "2026-11-28T21:10:00+00:00",
-   "watch": [],
-   "summary": "Ferrari boss Frederic Vasseur says the team had their \"worst\" qualifying of the season after Charles Leclerc and Lewis Hamilton qualified seventh and ninth for the Qatar Grand Prix."
-  },
-  {
-   "source": "Sky Sports",
-   "tier": 2,
-   "kind": "news",
-   "title": "Russell bounces back by beating Antonelli to Qatar GP pole",
-   "link": "https://www.skysports.com/f1/news/12040/13617466/qatar-gp-qualifying-george-russell-bounces-back-with-superb-performance-to-beat-mercedes-team-mate-kimi-antonelli-to-pole-position",
-   "published": "2026-11-28T21:15:00+00:00",
-   "watch": [],
-   "summary": "George Russell produced a superb performance in Qatar Grand Prix Qualifying to beat his Mercedes team-mate Kimi Antonelli to pole position."
+   "title": "Watch highlights as Hearts beat Celtic in Scottish Premiership",
+   "link": "https://www.bbc.co.uk/sport/videos/cmrlg2n5egpxo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-11-29T21:20:47+00:00",
+   "watch": [
+    "Celtic"
+   ],
+   "summary": "Watch highlights as Heart of Midlothian defeat Celtic 3-1 to move into third place in the Scottish Premiership, with the visitors left trailing leaders Rangers by two points."
   },
   {
    "source": "Transfermarkt",
@@ -800,48 +849,6 @@
    "summary": "The Swedish Allsvenskan today received its latest Transfermarkt market value update and as such 112 players across the top flight have received a new market value. The title of the most valuable..."
   },
   {
-   "source": "FourFourTwo",
-   "tier": 3,
-   "kind": "analysis",
-   "title": "‘Mauricio Pochettino is an incredible manager – I don’t understand why the US gave him an out on his new four-year contract, it’s left a gaping hole’ American great gives his verdict to FFT after national team coach’s exit to Manchester United",
-   "link": "https://www.fourfourtwo.com/person/coaches-managers/mauricio-pochettino-is-an-incredible-manager-i-dont-understand-why-the-us-gave-him-an-out-on-his-new-four-year-contract-its-left-a-gaping-hole-american-great-gives-his-verdict-to-fft-after-national-team-coachs-exit-to-manchester-united",
-   "published": "2026-11-27T12:00:00+00:00",
-   "watch": [
-    "Man United"
-   ],
-   "summary": "A former US international has had his say on the Argentine's move to Old Trafford"
-  },
-  {
-   "source": "FourFourTwo",
-   "tier": 3,
-   "kind": "analysis",
-   "title": "Best EA Sports FC 27 Black Friday deals available right now",
-   "link": "https://www.fourfourtwo.com/products-kit/best-ea-sports-fc-27-black-friday-deals-available-right-now",
-   "published": "2026-11-27T12:51:14+00:00",
-   "watch": [],
-   "summary": "Get your hands on a copy of the new EA Sports FC 27 game with these Black Friday deals"
-  },
-  {
-   "source": "FourFourTwo",
-   "tier": 3,
-   "kind": "analysis",
-   "title": "NEW ISSUE: The Awards issue: our review of 2026 looking at the winners and those who made the biggest impact in the past 12 months. PLUS James McClean answers your questions",
-   "link": "https://www.fourfourtwo.com/team/new-issue-the-awards-issue-our-review-of-2026-looking-at-the-winners-and-those-who-made-the-biggest-impact-in-the-past-12-months-plus-james-mcclean-answers-your-questions",
-   "published": "2026-11-27T15:00:00+00:00",
-   "watch": [],
-   "summary": "Get your hands on the latest issue of FourFourTwo magazine – available in print or on your device now"
-  },
-  {
-   "source": "FourFourTwo",
-   "tier": 3,
-   "kind": "analysis",
-   "title": "Why isn't everybody talking about AFC Bournemouth? The Cherries are the closest thing to a Football Manager save in real life",
-   "link": "https://www.fourfourtwo.com/team/why-isnt-everybody-talking-about-afc-bournemouth-the-cherries-are-the-closest-thing-to-a-football-manager-save-in-real-life",
-   "published": "2026-11-27T15:16:00+00:00",
-   "watch": [],
-   "summary": "Bournemouth have won 10 on the bounce across all competitions for the first time in the club's history - their incredible form is proof they are the template for teams everywhere"
-  },
-  {
    "source": "Transfermarkt",
    "tier": 3,
    "kind": "data",
@@ -850,108 +857,6 @@
    "published": "2026-11-27T15:26:34+00:00",
    "watch": [],
    "summary": "For natural born goalscorers, not many awards have the same prestige as the European Golden Boot. Each season, the award is given to the player who racks up the most points. The points are..."
-  },
-  {
-   "source": "FourFourTwo",
-   "tier": 3,
-   "kind": "analysis",
-   "title": "'Nothing will change at Manchester United until owners leave' Lianne Sanderson on the Glazers at Old Trafford",
-   "link": "https://www.fourfourtwo.com/team/nothing-will-change-at-manchester-united-until-owners-leave-lianne-sanderson-on-the-glazers-at-old-trafford",
-   "published": "2026-11-27T16:00:00+00:00",
-   "watch": [
-    "Man United"
-   ],
-   "summary": "The former England international believes Manchester United's problems go far beyond what any new manager can fix"
-  },
-  {
-   "source": "FourFourTwo",
-   "tier": 3,
-   "kind": "analysis",
-   "title": "‘No disrespect to anybody, but the only team in control is Arsenal’ Thierry Henry dismisses Liverpool and Manchester City title threat",
-   "link": "https://www.fourfourtwo.com/team/no-disrespect-to-anybody-but-the-only-team-in-control-is-arsenal-thierry-henry-dismisses-liverpool-and-manchester-city-title-threat",
-   "published": "2026-11-27T16:06:58+00:00",
-   "watch": [
-    "Arsenal",
-    "Liverpool",
-    "Man City"
-   ],
-   "summary": "Arsenal legend Thierry Henry expects his former employers to become back-to-back Premier League champions this season"
-  },
-  {
-   "source": "FourFourTwo",
-   "tier": 3,
-   "kind": "analysis",
-   "title": "Watch Nottingham Forest vs Chelsea: FREE streams and TV channels",
-   "link": "https://www.fourfourtwo.com/competition/watch-nottingham-forest-vs-chelsea-premier-league-free",
-   "published": "2026-11-27T17:00:00+00:00",
-   "watch": [
-    "Chelsea"
-   ],
-   "summary": "Here's how to watch Nottingham Forest vs Chelsea for free from anywhere, as Oliver Glasner's side host the Blues in an exciting slice of Friday Night Football."
-  },
-  {
-   "source": "FourFourTwo",
-   "tier": 3,
-   "kind": "analysis",
-   "title": "‘We had a long list of criteria for clubs we were looking at, and Shrewsbury Town ticked all the boxes’ Former Premier League star Brad Friedel tells FFT why he and his American consortium recently bought a League Two club",
-   "link": "https://www.fourfourtwo.com/person/we-had-a-long-list-of-criteria-for-clubs-we-were-looking-at-and-shrewsbury-town-ticked-all-the-boxes-former-premier-league-star-brad-friedel-tells-fft-why-he-and-his-american-consortium-recently-bought-a-league-two-club",
-   "published": "2026-11-27T17:00:00+00:00",
-   "watch": [],
-   "summary": "US goalkeeping legend explains why he's become sporting director at the New Meadow"
-  },
-  {
-   "source": "FourFourTwo",
-   "tier": 3,
-   "kind": "analysis",
-   "title": "FourFourTwo's Weekend Crossword 81: Ones, Twos and Threes",
-   "link": "https://www.fourfourtwo.com/quiz/fourfourtwo-weekend-crossword-81",
-   "published": "2026-11-28T07:00:00+00:00",
-   "watch": [],
-   "summary": "It's time for another Weekend Crossword from FourFourTwo"
-  },
-  {
-   "source": "FourFourTwo",
-   "tier": 3,
-   "kind": "analysis",
-   "title": "What exactly are Xabi Alonso's Chelsea trying to be?",
-   "link": "https://www.fourfourtwo.com/person/coaches-managers/what-exactly-are-xabi-alonsos-chelsea-trying-to-be",
-   "published": "2026-11-28T07:00:00+00:00",
-   "watch": [
-    "Chelsea"
-   ],
-   "summary": "The Blues' lack of a clear identity is as much of a problem as poor results"
-  },
-  {
-   "source": "FourFourTwo",
-   "tier": 3,
-   "kind": "analysis",
-   "title": "‘Wrexham are our rivals, so that’s not the club I want to talk about, but Bournemouth, Brentford and Brighton have been unbelievable success stories – it shows things can happen’ Brad Friedel tells FFT about his ambitions after Shrewsbury Town takeover",
-   "link": "https://www.fourfourtwo.com/person/wrexham-are-our-rivals-so-thats-not-the-club-i-want-to-talk-about-but-bournemouth-brentford-and-brighton-have-been-unbelievable-success-stories-it-shows-things-can-happen-brad-friedel-tells-fft-about-his-ambitions-after-shrewsbury-town-takeover",
-   "published": "2026-11-28T08:00:00+00:00",
-   "watch": [],
-   "summary": "Legendary US goalkeeper is taking inspiration from some high-flying clubs as he takes on sporting director role in League Two"
-  },
-  {
-   "source": "FourFourTwo",
-   "tier": 3,
-   "kind": "analysis",
-   "title": "From Gunnersaurus to a giant cucumber: FourFourTwo ranks the 30 greatest football mascots in the world",
-   "link": "https://www.fourfourtwo.com/person/coaches-managers/from-gunnersaurus-to-a-giant-cucumber-fourfourtwo-ranks-the-30-greatest-football-mascots-in-the-world",
-   "published": "2026-11-28T09:00:00+00:00",
-   "watch": [],
-   "summary": "It's time to rate the finest Wombles, jalapeno peppers and chainsaw-wielding maniacs that football has to offer"
-  },
-  {
-   "source": "FourFourTwo",
-   "tier": 3,
-   "kind": "analysis",
-   "title": "You owe an apology to every player you’ve ever booed for leaving - thanks to Bayern Munich",
-   "link": "https://www.fourfourtwo.com/person/player/you-owe-an-apology-to-every-player-youve-ever-booed-for-leaving-thanks-to-bayern-munich",
-   "published": "2026-11-28T10:00:00+00:00",
-   "watch": [
-    "Bayern"
-   ],
-   "summary": "We ask players for loyalty - but where's the loyalty from the clubs themselves?"
   },
   {
    "source": "FourFourTwo",
@@ -1051,6 +956,150 @@
     "Liverpool"
    ],
    "summary": "The Norwegian left-back left Anfield in 2008"
+  },
+  {
+   "source": "FourFourTwo",
+   "tier": 3,
+   "kind": "analysis",
+   "title": "Pre-Match Poser no.55: Can you answer this elite-level football quiz question?",
+   "link": "https://www.fourfourtwo.com/quiz/pre-match-poser-no-55",
+   "published": "2026-11-29T07:00:00+00:00",
+   "watch": [],
+   "summary": "Let's mark the last Sunday of the month with another Pre-Match Poser"
+  },
+  {
+   "source": "FourFourTwo",
+   "tier": 3,
+   "kind": "analysis",
+   "title": "Enzo Maresca's comments have done him no favours as Manchester City identity crisis nears Arsenal nadir",
+   "link": "https://www.fourfourtwo.com/team/enzo-marescas-comments-have-done-him-no-favours-as-manchester-city-identity-crisis-nears-arsenal-nadir",
+   "published": "2026-11-29T08:00:00+00:00",
+   "watch": [
+    "Arsenal",
+    "Man City"
+   ],
+   "summary": "Manchester City boss Enzo Maresca’s comments on Pep Guardiola have come back to bite him"
+  },
+  {
+   "source": "FourFourTwo",
+   "tier": 3,
+   "kind": "analysis",
+   "title": "How to watch Swansea City vs Cardiff City: Live stream details and TV channels for South Wales derby",
+   "link": "https://www.fourfourtwo.com/competition/watch-swansea-city-vs-cardiff-city-south-wales-derby",
+   "published": "2026-11-29T09:00:00+00:00",
+   "watch": [],
+   "summary": "Here's how to watch Swansea City vs Cardiff City from anywhere in the world in the first South Wales derby of the 2026/27 EFL Championship season."
+  },
+  {
+   "source": "FourFourTwo",
+   "tier": 3,
+   "kind": "analysis",
+   "title": "“Bobby was more than a manager to me, he was a father figure. I knew I was safe with him” Gary Lineker, Paul Gascoigne and England legends on the magic of Sir Bobby Robson",
+   "link": "https://www.fourfourtwo.com/person/coaches-managers/bobby-was-more-than-a-manager-to-me-he-was-a-father-figure-i-knew-i-was-safe-with-him-gary-lineker-paul-gascoigne-and-england-legends-on-the-magic-of-sir-bobby-robson",
+   "published": "2026-11-29T09:00:00+00:00",
+   "watch": [],
+   "summary": "Terry Butcher and writer Neil Prentice have paid homage to Robson in new book Almost Immortal – former Three Lions stars hail the legendary boss, via stories of electric shocks, Cameroonian spies and a mummified Gazza"
+  },
+  {
+   "source": "FourFourTwo",
+   "tier": 3,
+   "kind": "analysis",
+   "title": "Watch Everton vs Liverpool: FREE streams and TV channels",
+   "link": "https://www.fourfourtwo.com/competition/watch-everton-vs-liverpool-premier-league-2026-27-free",
+   "published": "2026-11-29T09:00:00+00:00",
+   "watch": [
+    "Liverpool"
+   ],
+   "summary": "Here's how to watch Everton vs Liverpool for free online from anywhere in the world, in the first Merseyside Derby of the Premier League 2026/27 season."
+  },
+  {
+   "source": "FourFourTwo",
+   "tier": 3,
+   "kind": "analysis",
+   "title": "How to watch Feyenoord vs Ajax: Live stream details and TV channels for De Klassieker",
+   "link": "https://www.fourfourtwo.com/competition/watch-feyenoord-vs-ajax-de-klassieker-free",
+   "published": "2026-11-29T10:00:00+00:00",
+   "watch": [
+    "Ajax"
+   ],
+   "summary": "Here's how to watch Feyenoord vs Ajax from anywhere in the world as De Klassieker takes centre stage in the Eredivisie."
+  },
+  {
+   "source": "FourFourTwo",
+   "tier": 3,
+   "kind": "analysis",
+   "title": "Graeme Souness on the backlash he faced after signing a Catholic player for Rangers",
+   "link": "https://www.fourfourtwo.com/person/player/after-i-signed-mo-johnston-the-special-branch-advised-me-dont-drive-under-any-bridges-people-might-throw-bricks-at-your-car-graeme-souness-on-the-backlash-he-faced-after-signing-a-catholic-player-for-rangers",
+   "published": "2026-11-29T11:00:00+00:00",
+   "watch": [],
+   "summary": "The former Scotland forward’s 1989 move to Ibrox was one of Scottish football’s most controversial transfers"
+  },
+  {
+   "source": "FourFourTwo",
+   "tier": 3,
+   "kind": "analysis",
+   "title": "Watch Sunderland vs Tottenham Hotspur: Live streams",
+   "link": "https://www.fourfourtwo.com/competition/watch-sunderland-vs-tottenham-hotspur-premier-league-2026-27",
+   "published": "2026-11-29T11:05:00+00:00",
+   "watch": [
+    "Tottenham"
+   ],
+   "summary": "Here's how to watch Sunderland vs Tottenham Hotspur online from anywhere in the world as the Black Cats host Roberto De Zerbi's side in the Premier League."
+  },
+  {
+   "source": "FourFourTwo",
+   "tier": 3,
+   "kind": "analysis",
+   "title": "Watch Brighton vs Newcastle United for FREE: Live streams",
+   "link": "https://www.fourfourtwo.com/competition/watch-brighton-vs-newcastle-united-premier-league-2026-27-free",
+   "published": "2026-11-29T11:20:00+00:00",
+   "watch": [],
+   "summary": "Here's how to watch Brighton vs Newcastle United for free online from anywhere, as the high-flying Seagulls face the Magpies in the Premier League."
+  },
+  {
+   "source": "FourFourTwo",
+   "tier": 3,
+   "kind": "analysis",
+   "title": "How to watch Crystal Palace vs Hull City: Live streams",
+   "link": "https://www.fourfourtwo.com/competition/watch-crystal-palace-vs-hull-city-premier-league-2026-27",
+   "published": "2026-11-29T12:00:00+00:00",
+   "watch": [],
+   "summary": "Here's how to watch Crystal Palace vs Hull City online from anywhere, as Thomas Frank eyes his first Premier League win as Eagles manager."
+  },
+  {
+   "source": "FourFourTwo",
+   "tier": 3,
+   "kind": "analysis",
+   "title": "Stan Collymore on the impressive longevity of Sir Alex Ferguson",
+   "link": "https://www.fourfourtwo.com/person/player/my-career-was-only-14-years-sir-alex-ferguson-was-there-for-27-its-sad-for-manchester-united-that-theyve-frittered-away-what-they-inherited-when-he-retired-stan-collymore-on-fergies-longevity",
+   "published": "2026-11-29T13:00:00+00:00",
+   "watch": [
+    "Liverpool"
+   ],
+   "summary": "The former Nottingham Forest and Liverpool forward has reflected on Fergie’s ‘stunning’ achievements at Old Trafford"
+  },
+  {
+   "source": "FourFourTwo",
+   "tier": 3,
+   "kind": "analysis",
+   "title": "Watch Arsenal vs Manchester City: FREE streams and TV info",
+   "link": "https://www.fourfourtwo.com/competition/watch-arsenal-vs-manchester-city-premier-league-2026-27-free",
+   "published": "2026-11-29T13:30:00+00:00",
+   "watch": [
+    "Arsenal",
+    "Man City"
+   ],
+   "summary": "Here's how to watch Arsenal vs Manchester City for free online from anywhere in the world, as the Premier League champions face their title rivals."
+  },
+  {
+   "source": "FourFourTwo",
+   "tier": 3,
+   "kind": "analysis",
+   "title": "Vivianne Miedema on how Euro 2022 changed English football forever",
+   "link": "https://www.fourfourtwo.com/person/player/england-winning-the-euros-has-really-developed-womens-football-the-change-has-been-massive-in-the-last-10-years-vivianne-miedema-on-how-euro-2022-changed-english-football-forever",
+   "published": "2026-11-29T16:00:00+00:00",
+   "watch": [],
+   "summary": "The Netherlands international arrived in English football in 2017"
   }
  ]
 }
