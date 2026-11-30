@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Speed</title>
+<style>
+  :root{--bg:#0d0e1a;--fg:#eef0ff;--dim:#8d90b5;--acc:#7c83ff;--line:#23264a;--warn:#ffb86b}
+  @media (prefers-color-scheme: light){:root{--bg:#f6f6fd;--fg:#14152b;--dim:#6a6d92;--acc:#4f55e6;--line:#dcdef5;--warn:#b25a00}}
+  *{box-sizing:border-box;margin:0}
+  html,body{height:100%}
+  body{background:var(--bg);color:var(--fg);font:16px/1.4 ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+    display:flex;flex-direction:column;padding:max(20px,env(safe-area-inset-top)) 20px max(20px,env(safe-area-inset-bottom))}
+  header{display:flex;justify-content:space-between;align-items:center;color:var(--dim);font-size:13px;letter-spacing:.08em;text-transform:uppercase}
+  button{font:inherit;color:var(--fg);background:transparent;border:1px solid var(--line);border-radius:999px;padding:8px 16px}
+  button:active{background:var(--line)}
+  main{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+  #v{font-size:min(42vw,300px);font-weight:700;line-height:.9;font-variant-numeric:tabular-nums;letter-spacing:-.04em}
+  #u{color:var(--acc);font-size:22px;font-weight:600;margin-top:10px;letter-spacing:.06em}
+  #bar{width:100%;max-width:520px;height:6px;border-radius:3px;background:var(--line);margin-top:28px;overflow:hidden}
+  #fill{height:100%;width:0;background:var(--acc);transition:width .6s}
+  #msg{color:var(--dim);font-size:14px;margin-top:18px;min-height:20px;max-width:34ch}
+  #msg.warn{color:var(--warn)}
+  #start{font-size:18px;padding:14px 28px;border-color:var(--acc);margin-top:22px}
+  footer{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;border-top:1px solid var(--line);padding-top:16px}
+  footer div{text-align:center}
+  footer b{display:block;font-size:24px;font-variant-numeric:tabular-nums}
+  footer span{color:var(--dim);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+</style>
+</head>
+<body>
+<header><span>Speed</span><span><button id="unit">mph</button> <button id="reset">Reset</button></span></header>
+<main>
+  <div id="v">--</div>
+  <div id="u">km/h</div>
+  <div id="bar"><div id="fill"></div></div>
+  <div id="msg">Tap start and allow location. Sit by a window.</div>
+  <button id="start">Start</button>
+</main>
+<footer>
+  <div><b id="max">--</b><span>Max</span></div>
+  <div><b id="avg">--</b><span>Average</span></div>
+  <div><b id="dist">--</b><span id="dl">km</span></div>
+</footer>
+<script>
+(function(){
+  var kmh=true, last=null, cur=null, max=0, dist=0, t0=null, wid=null, lock=null;
+  var $=function(i){return document.getElementById(i)};
+  function f(ms){return ms==null?null:ms*(kmh?3.6:2.23694)}
+  function hav(a,b){var R=6371000,r=Math.PI/180,dl=(b.lat-a.lat)*r,dn=(b.lon-a.lon)*r,
+    x=Math.sin(dl/2)*Math.sin(dl/2)+Math.cos(a.lat*r)*Math.cos(b.lat*r)*Math.sin(dn/2)*Math.sin(dn/2);
+    return 2*R*Math.asin(Math.sqrt(x))}
+  function draw(){
+    $('u').textContent=kmh?'km/h':'mph'; $('unit').textContent=kmh?'mph':'km/h'; $('dl').textContent=kmh?'km':'mi';
+    $('v').textContent=cur==null?'--':Math.round(f(cur));
+    $('max').textContent=max?Math.round(f(max)):'--';
+    var el=t0?(Date.now()-t0)/1000:0;
+    $('avg').textContent=el>5&&dist>0?Math.round(f(dist/el)):'--';
+    $('dist').textContent=dist?(dist/(kmh?1000:1609.34)).toFixed(1):'--';
+    $('fill').style.width=Math.min(100,(cur||0)/71.5*100)+'%';
+  }
+  function say(t,w){$('msg').textContent=t;$('msg').className=w?'warn':''}
+  function ok(p){
+    var c=p.coords, now={lat:c.latitude,lon:c.longitude,t:p.timestamp};
+    if(c.accuracy>150){say('Weak GPS fix (within '+Math.round(c.accuracy)+' m). Move toward a window.',true);return}
+    var s=c.speed;
+    if(last){
+      var d=hav(last,now), dt=(now.t-last.t)/1000;
+      if(dt>0&&dt<30){
+        if(s==null||isNaN(s)) s=d/dt;
+        if(d>c.accuracy/4||s>1) dist+=d;
+      }
+    }
+    if(s==null||isNaN(s)) s=0;
+    if(s<0.5) s=0;
+    cur=s; if(s>max&&s<120) max=s;
+    if(!t0) t0=Date.now();
+    last=now;
+    say('GPS within '+Math.round(c.accuracy)+' m');
+    draw();
+  }
+  function err(e){
+    var m=e.code===1?'Location is blocked for this page. Allow it in the browser, or open this page in the browser instead of inside the app.'
+      :e.code===3?'No GPS fix yet. Hold the phone near a window.'
+      :'Location is not available right now.';
+    say(m,true);
+  }
+  function start(){
+    if(!('geolocation' in navigator)){say('This browser has no location support.',true);return}
+    $('start').style.display='none'; say('Waiting for GPS...');
+    try{wid=navigator.geolocation.watchPosition(ok,err,{enableHighAccuracy:true,maximumAge:0,timeout:20000})}
+    catch(x){say('Location is blocked here. Open this page in the browser.',true)}
+    try{if(navigator.wakeLock)navigator.wakeLock.request('screen').then(function(l){lock=l}).catch(function(){})}catch(x){}
+  }
+  $('start').onclick=start;
+  $('unit').onclick=function(){kmh=!kmh;draw()};
+  $('reset').onclick=function(){max=0;dist=0;t0=cur!=null?Date.now():null;draw()};
+  document.addEventListener('visibilitychange',function(){
+    if(document.visibilityState==='visible'&&wid!=null){try{if(navigator.wakeLock)navigator.wakeLock.request('screen').then(function(l){lock=l}).catch(function(){})}catch(x){}}
+  });
+  setInterval(draw,1000);
+})();
+</script>
+</body>
+</html>
