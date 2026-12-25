@@ -1,0 +1,652 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <title>Chicago — Dec 25–29, 2026</title>
+  <meta name="description" content="Four nights in Chicago (Dec 25–29, 2026): illustrated itinerary, downtown map, dining guide, weather forecast, coffee, and casual spots." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Chicago — Dec 25–29, 2026" />
+  <meta property="og:description" content="Illustrated itinerary, downtown map, and dining guide for four winter nights in Chicago." />
+  <meta property="og:url" content="https://sadh.app/misc/chicago2026.html" />
+  <meta property="og:image" content="https://sadh.app/misc/chicago2026-img/01-itinerary.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Chicago — Dec 25–29, 2026" />
+  <meta name="twitter:description" content="Illustrated itinerary, downtown map, and dining guide for four winter nights in Chicago." />
+  <meta name="twitter:image" content="https://sadh.app/misc/chicago2026-img/01-itinerary.jpg" />
+  <meta name="theme-color" content="#F7F4EC" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-12 -12 24 24'%3E%3Cpolygon points='0,-9 1.71,-2.96 7.79,-4.5 3.42,0 7.79,4.5 1.71,2.96 0,9 -1.71,2.96 -7.79,4.5 -3.42,0 -7.79,-4.5 -1.71,-2.96' fill='%23C0523A'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #F7F4EC;
+      --surface: #FFFDF8;
+      --ink: #142942;
+      --slate: #385470;
+      --muted: #5F748A;
+      --powder: #86AECC;
+      --rule: rgba(20, 41, 66, 0.13);
+      --fri: #C0523A;
+      --sat: #235A8C;
+      --sun: #276B5A;
+      --mon: #7D3E5D;
+      --tue: #8F5F30;
+      --michelin: #C42432;
+      --serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+      --sans: "Inter", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { background: var(--bg); color: var(--ink); scroll-behavior: smooth; }
+    body {
+      font-family: var(--sans);
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.5;
+      font-variant-numeric: lining-nums;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .wrap {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: clamp(28px, 5vw, 56px) clamp(16px, 3vw, 28px) 64px;
+    }
+
+    /* Header */
+    header {
+      text-align: center;
+      margin-bottom: clamp(26px, 4vw, 40px);
+    }
+    h1 {
+      font-family: var(--serif);
+      font-size: clamp(44px, 7vw, 68px);
+      font-weight: 600;
+      letter-spacing: 0.24em;
+      padding-left: 0.24em;
+      color: var(--ink);
+      line-height: 1.02;
+    }
+    .stars-bar {
+      display: block;
+      width: min(380px, 84%);
+      height: auto;
+      margin: 10px auto 10px;
+    }
+    .subtitle {
+      font-family: var(--serif);
+      font-style: italic;
+      font-size: clamp(22px, 3.2vw, 29px);
+      font-weight: 500;
+      color: var(--slate);
+      letter-spacing: 0.015em;
+    }
+    .meta {
+      margin-top: 12px;
+      font-size: 13px;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 6px 14px;
+    }
+    .meta-sep { color: var(--powder); }
+
+    /* Slides Gallery */
+    .slides {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+      margin-bottom: clamp(32px, 5vw, 48px);
+    }
+    .slide-card {
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 8px 24px rgba(20, 41, 66, 0.06);
+      display: flex;
+      flex-direction: column;
+    }
+    .slide-trigger {
+      display: block;
+      border: 0;
+      background: var(--bg);
+      padding: 0;
+      cursor: zoom-in;
+      overflow: hidden;
+      width: 100%;
+    }
+    .slide-trigger img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 9 / 16;
+      object-fit: cover;
+      transition: transform 0.25s ease;
+    }
+    .slide-trigger:hover img,
+    .slide-trigger:focus-visible img {
+      transform: scale(1.015);
+    }
+    .slide-trigger:focus-visible {
+      outline: 2px solid var(--sat);
+      outline-offset: -2px;
+    }
+    .slide-foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 11px 14px;
+      border-top: 1px solid var(--rule);
+      background: var(--surface);
+    }
+    .slide-label {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink);
+      letter-spacing: -0.01em;
+    }
+    .slide-link {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--slate);
+      text-decoration: none;
+      padding: 4px 9px;
+      border: 1px solid var(--rule);
+      border-radius: 6px;
+      background: var(--bg);
+      white-space: nowrap;
+      transition: border-color 0.15s ease, color 0.15s ease;
+    }
+    .slide-link:hover,
+    .slide-link:focus-visible {
+      color: var(--ink);
+      border-color: var(--slate);
+    }
+
+    /* Section Headings */
+    .section-head {
+      display: flex;
+      align-items: baseline;
+      gap: 14px;
+      margin-bottom: 16px;
+    }
+    .section-head h2 {
+      font-family: var(--serif);
+      font-size: 28px;
+      font-weight: 600;
+      color: var(--ink);
+      letter-spacing: 0.01em;
+      white-space: nowrap;
+    }
+    .section-rule {
+      flex: 1;
+      height: 1px;
+      background: var(--rule);
+    }
+    .section-note {
+      font-size: 12.5px;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+
+    /* Day Cards */
+    .days-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 16px;
+      margin-bottom: clamp(28px, 4vw, 40px);
+    }
+    .day-card {
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      border-top: 4px solid var(--ink);
+      border-radius: 10px;
+      padding: 16px 18px 18px;
+      box-shadow: 0 4px 14px rgba(20, 41, 66, 0.04);
+    }
+    .day-card.fri { border-top-color: var(--fri); }
+    .day-card.sat { border-top-color: var(--sat); }
+    .day-card.sun { border-top-color: var(--sun); }
+    .day-card.mon { border-top-color: var(--mon); }
+    .day-card.tue { border-top-color: var(--tue); }
+
+    .day-title {
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      margin-bottom: 3px;
+    }
+    .day-card.fri .day-title { color: var(--fri); }
+    .day-card.sat .day-title { color: var(--sat); }
+    .day-card.sun .day-title { color: var(--sun); }
+    .day-card.mon .day-title { color: var(--mon); }
+    .day-card.tue .day-title { color: var(--tue); }
+
+    .day-wx {
+      font-size: 12.5px;
+      color: var(--muted);
+      margin-bottom: 12px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .agenda {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .agenda li {
+      font-size: 13.5px;
+      color: var(--ink);
+      line-height: 1.45;
+    }
+    .agenda .when {
+      font-weight: 600;
+      color: var(--slate);
+      margin-right: 4px;
+    }
+    .agenda .addr {
+      display: block;
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 1px;
+    }
+    .tag {
+      display: inline-block;
+      font-size: 10.5px;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      padding: 1px 6px;
+      border-radius: 999px;
+      background: #EFEBE0;
+      color: var(--slate);
+      margin-left: 5px;
+      vertical-align: 1px;
+      white-space: nowrap;
+    }
+    .michelin {
+      display: inline-block;
+      width: 14px;
+      height: 14px;
+      vertical-align: -2px;
+      margin-left: 3px;
+    }
+
+    /* Coffee & Casual Strip */
+    .extras {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+    .extra-box {
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      border-radius: 10px;
+      padding: 15px 18px 16px;
+    }
+    .extra-box h3 {
+      font-family: var(--serif);
+      font-size: 22px;
+      font-weight: 600;
+      color: var(--ink);
+      margin-bottom: 10px;
+    }
+    .extra-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .extra-list li {
+      font-size: 13.5px;
+      line-height: 1.42;
+      color: var(--ink);
+    }
+    .extra-list .note {
+      color: var(--muted);
+      font-size: 12.5px;
+    }
+
+    footer {
+      margin-top: 38px;
+      padding-top: 16px;
+      border-top: 1px solid var(--rule);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px 18px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    /* Lightbox */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 1000;
+      background: rgba(14, 24, 38, 0.92);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .lightbox.open { display: flex; }
+    .lb-inner {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      max-width: 96vw;
+      max-height: 94vh;
+    }
+    .lb-img {
+      max-width: 92vw;
+      max-height: 84vh;
+      width: auto;
+      height: auto;
+      border-radius: 8px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+      background: var(--bg);
+    }
+    .lb-bar {
+      margin-top: 12px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: #F7F4EC;
+      font-size: 13px;
+    }
+    .lb-btn {
+      appearance: none;
+      border: 1px solid rgba(247, 244, 236, 0.32);
+      background: rgba(247, 244, 236, 0.12);
+      color: #F7F4EC;
+      font-family: var(--sans);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    .lb-btn:hover,
+    .lb-btn:focus-visible {
+      background: rgba(247, 244, 236, 0.24);
+      border-color: rgba(247, 244, 236, 0.65);
+    }
+    .lb-close {
+      position: fixed;
+      top: 16px;
+      right: 18px;
+      z-index: 1002;
+    }
+
+    @media (max-width: 760px) {
+      .meta { flex-direction: column; align-items: center; gap: 3px; }
+      .meta-sep { display: none; }
+      .slides { grid-template-columns: 1fr; max-width: 440px; margin-left: auto; margin-right: auto; }
+      .extras { grid-template-columns: 1fr; }
+      .section-head { flex-wrap: wrap; gap: 6px 10px; }
+      .section-note { white-space: normal; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * { transition: none !important; scroll-behavior: auto !important; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>CHICAGO</h1>
+      <svg class="stars-bar" viewBox="0 0 450 34" aria-hidden="true">
+        <line x1="0" y1="5" x2="450" y2="5" stroke="#86AECC" stroke-width="1.5" stroke-opacity="0.88" />
+        <polygon points="169.00,7.50 170.81,13.87 177.23,12.25 172.61,17.00 177.23,21.75 170.81,20.13 169.00,26.50 167.19,20.13 160.77,21.75 165.39,17.00 160.77,12.25 167.19,13.87" fill="#C0523A" />
+        <polygon points="206.30,7.50 208.11,13.87 214.53,12.25 209.91,17.00 214.53,21.75 208.11,20.13 206.30,26.50 204.49,20.13 198.07,21.75 202.69,17.00 198.07,12.25 204.49,13.87" fill="#C0523A" />
+        <polygon points="243.70,7.50 245.51,13.87 251.93,12.25 247.31,17.00 251.93,21.75 245.51,20.13 243.70,26.50 241.89,20.13 235.47,21.75 240.09,17.00 235.47,12.25 241.89,13.87" fill="#C0523A" />
+        <polygon points="281.00,7.50 282.81,13.87 289.23,12.25 284.61,17.00 289.23,21.75 282.81,20.13 281.00,26.50 279.19,20.13 272.77,21.75 277.39,17.00 272.77,12.25 279.19,13.87" fill="#C0523A" />
+        <line x1="0" y1="29" x2="450" y2="29" stroke="#86AECC" stroke-width="1.5" stroke-opacity="0.88" />
+      </svg>
+      <p class="subtitle">Dec 25 – 29, 2026 &nbsp;&middot;&nbsp; 4 Nights</p>
+      <p class="meta">
+        <span>Base: Hyatt Regency Chicago (151 E Wacker Dr)</span>
+        <span class="meta-sep">&middot;</span>
+        <span>UA 2827 (SFO 10:20 am &rarr; ORD 4:55 pm)</span>
+        <span class="meta-sep">&middot;</span>
+        <span>UA 1840 (ORD 7:45 pm &rarr; SJC 10:45 pm)</span>
+      </p>
+    </header>
+
+    <section class="slides" aria-label="Trip slides">
+      <figure class="slide-card">
+        <button class="slide-trigger" type="button" data-index="0" aria-label="Open Itinerary slide full screen">
+          <img src="chicago2026-img/01-itinerary.jpg" alt="Chicago Dec 25 to 29, 2026 itinerary slide with daily weather in Celsius and flight details" />
+        </button>
+        <figcaption class="slide-foot">
+          <span class="slide-label">01 &middot; Itinerary</span>
+          <a class="slide-link" href="chicago2026-img/01-itinerary.jpg" target="_blank" rel="noopener">Full-Res JPG</a>
+        </figcaption>
+      </figure>
+
+      <figure class="slide-card">
+        <button class="slide-trigger" type="button" data-index="1" aria-label="Open Downtown Map slide full screen">
+          <img src="chicago2026-img/02-map.jpg" alt="Watercolor map of downtown Chicago with day-colored pins and times" />
+        </button>
+        <figcaption class="slide-foot">
+          <span class="slide-label">02 &middot; Downtown Map</span>
+          <a class="slide-link" href="chicago2026-img/02-map.jpg" target="_blank" rel="noopener">Full-Res JPG</a>
+        </figcaption>
+      </figure>
+
+      <figure class="slide-card">
+        <button class="slide-trigger" type="button" data-index="2" aria-label="Open Chicago Bites slide full screen">
+          <img src="chicago2026-img/03-bites.jpg" alt="Chicago dining highlights collage with Miru, Au Cheval, Elske, Indienne, Xoco, and Kasama" />
+        </button>
+        <figcaption class="slide-foot">
+          <span class="slide-label">03 &middot; Chicago Bites</span>
+          <a class="slide-link" href="chicago2026-img/03-bites.jpg" target="_blank" rel="noopener">Full-Res JPG</a>
+        </figcaption>
+      </figure>
+    </section>
+
+    <div class="section-head">
+      <h2>Day by Day</h2>
+      <span class="section-rule"></span>
+      <span class="section-note">Local Chicago times (CT) &middot; NWS Loop forecast (&deg;C)</span>
+    </div>
+
+    <div class="days-grid">
+      <section class="day-card fri">
+        <h3 class="day-title">Fri, Dec 25</h3>
+        <p class="day-wx">3&deg; / 2&deg;C &middot; Sunny day, breezy night (24&ndash;32 km/h)</p>
+        <ul class="agenda">
+          <li>
+            <span class="when">4:55 pm</span> Land at ORD (UA 2827) &rarr; Blue Line L to Loop <span class="tag">Travel</span>
+          </li>
+          <li>
+            <span class="when">8:30 pm</span> <strong>Miru at The St. Regis</strong> &middot; Sushi Bar <span class="tag">Dinner</span>
+            <span class="addr">401 E Wacker Dr, Lakeshore East</span>
+          </li>
+        </ul>
+      </section>
+
+      <section class="day-card sat">
+        <h3 class="day-title">Sat, Dec 26</h3>
+        <p class="day-wx">6&deg; / 1&deg;C &middot; Mostly cloudy, late-night mix possible</p>
+        <ul class="agenda">
+          <li>
+            <span class="when">Late AM</span> <strong>Tiffany Dome</strong> (free, 10 am&ndash;5 pm) <span class="tag">Walk</span>
+            <span class="addr">Chicago Cultural Center, 78 E Washington St</span>
+          </li>
+          <li>
+            <span class="when">Early PM</span> <strong>Art Institute of Chicago</strong> (11 am&ndash;5 pm) <span class="tag">Museum</span>
+            <span class="addr">111 S Michigan Ave</span>
+          </li>
+          <li>
+            <span class="when">Late lunch</span> <strong>Au Cheval</strong> <span class="tag">Bites</span>
+            <span class="addr">800 W Randolph St, West Loop</span>
+          </li>
+          <li>
+            <span class="when">PM / Eve</span> <strong>Xoco</strong> (open till 9:00 pm; closed Sun &amp; Mon) <span class="tag">Bites</span>
+            <span class="addr">65 W Illinois St, River North</span>
+          </li>
+        </ul>
+      </section>
+
+      <section class="day-card sun">
+        <h3 class="day-title">Sun, Dec 27</h3>
+        <p class="day-wx">5&deg; / &minus;2&deg;C &middot; Mostly sunny, light wind</p>
+        <ul class="agenda">
+          <li>
+            <span class="when">Late AM</span> <strong>Chicago Riverwalk</strong> <span class="tag">Walk</span>
+            <span class="addr">Loop &amp; Michigan Ave riverfront</span>
+          </li>
+          <li>
+            <span class="when">Afternoon</span> <strong>MCA Chicago</strong> (10 am&ndash;5 pm; closed Mon) <span class="tag">Museum</span>
+            <span class="addr">220 E Chicago Ave</span>
+          </li>
+          <li>
+            <span class="when">7:30 pm</span> <strong>Elske</strong><svg class="michelin" viewBox="-11.5 -11.5 23 23" aria-label="1 Michelin star" role="img"><path d="M -1.986,-3.441 A 3.40,3.40 0 1,1 1.986,-3.441 A 3.40,3.40 0 1,1 3.973,0.000 A 3.40,3.40 0 1,1 1.986,3.441 A 3.40,3.40 0 1,1 -1.986,3.441 A 3.40,3.40 0 1,1 -3.973,0.000 A 3.40,3.40 0 1,1 -1.986,-3.441 Z" fill="none" stroke="#C42432" stroke-width="1.65" stroke-linejoin="round" /><circle cx="0" cy="0" r="1.45" fill="#C42432" /></svg> &middot; Modern Danish <span class="tag">Dinner</span>
+            <span class="addr">1350 W Randolph St, West Loop</span>
+          </li>
+        </ul>
+      </section>
+
+      <section class="day-card mon">
+        <h3 class="day-title">Mon, Dec 28</h3>
+        <p class="day-wx">4&deg; / 0&deg;C &middot; Partly sunny, calm</p>
+        <ul class="agenda">
+          <li>
+            <span class="when">Afternoon</span> <strong>Chicago Architecture Center</strong> (10 am&ndash;5 pm) <span class="tag">Museum</span>
+            <span class="addr">111 E Wacker Dr</span>
+          </li>
+          <li>
+            <span class="when">PM</span> <strong>Mag Mile &amp; River North</strong> <span class="tag">Walk</span>
+            <span class="addr">Michigan Ave corridor</span>
+          </li>
+          <li>
+            <span class="when">8:30 pm</span> <strong>Indienne</strong><svg class="michelin" viewBox="-11.5 -11.5 23 23" aria-label="1 Michelin star" role="img"><path d="M -1.986,-3.441 A 3.40,3.40 0 1,1 1.986,-3.441 A 3.40,3.40 0 1,1 3.973,0.000 A 3.40,3.40 0 1,1 1.986,3.441 A 3.40,3.40 0 1,1 -1.986,3.441 A 3.40,3.40 0 1,1 -3.973,0.000 A 3.40,3.40 0 1,1 -1.986,-3.441 Z" fill="none" stroke="#C42432" stroke-width="1.65" stroke-linejoin="round" /><circle cx="0" cy="0" r="1.45" fill="#C42432" /></svg> &middot; Modern Indian <span class="tag">Dinner</span>
+            <span class="addr">217 W Huron St, River North</span>
+          </li>
+        </ul>
+      </section>
+
+      <section class="day-card tue">
+        <h3 class="day-title">Tue, Dec 29</h3>
+        <p class="day-wx">4&deg; / &minus;2&deg;C &middot; Partly sunny, calm</p>
+        <ul class="agenda">
+          <li>
+            <span class="when">Morning</span> <strong>Coffee &amp; riverfront stroll</strong> <span class="tag">Walk</span>
+            <span class="addr">Art Institute closed Tue &middot; MCA open 10 am&ndash;9 pm</span>
+          </li>
+          <li>
+            <span class="when">7:45 pm</span> Return flight <strong>UA 1840</strong> (ORD &rarr; SJC 10:45 pm PT) <span class="tag">Travel</span>
+          </li>
+        </ul>
+      </section>
+    </div>
+
+    <div class="section-head">
+      <h2>Nearby Coffee &amp; Casual Stops</h2>
+      <span class="section-rule"></span>
+      <span class="section-note">Walk times from 151 E Wacker Dr unless noted</span>
+    </div>
+
+    <div class="extras">
+      <div class="extra-box">
+        <h3>Coffee</h3>
+        <ul class="extra-list">
+          <li><strong>Intelligentsia</strong> &mdash; 53 E Randolph St <span class="note">&middot; 7-min walk</span></li>
+          <li><strong>Sawada Coffee</strong> &mdash; 112 N Green St <span class="note">&middot; 2 min from Au Cheval</span></li>
+          <li><strong>Caffe Umbria</strong> &mdash; 346 N Clark St <span class="note">&middot; 10-min walk</span></li>
+        </ul>
+      </div>
+
+      <div class="extra-box">
+        <h3>Casual Bites</h3>
+        <ul class="extra-list">
+          <li><strong>Labriola</strong> &mdash; 535 N Michigan Ave <span class="note">&middot; deep dish, 7-min walk</span></li>
+          <li><strong>Lou Malnati&rsquo;s</strong> &mdash; 439 N Wells St <span class="note">&middot; 12-min walk</span></li>
+          <li><strong>Portillo&rsquo;s</strong> &mdash; 100 W Ontario St <span class="note">&middot; Italian beef, open till 1 am</span></li>
+          <li><strong>Kasama</strong> &mdash; 1001 N Winchester Ave <span class="note">&middot; daytime bakery, Wed&ndash;Sun 9&ndash;3</span> <span class="tag">Optional</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <footer>
+      <span>Chicago &middot; Dec 25&ndash;29, 2026</span>
+      <span>Weather snapshot: NWS Chicago Loop, Dec 25, 2026</span>
+    </footer>
+  </div>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Slide viewer">
+    <button class="lb-btn lb-close" type="button" id="lb-close" aria-label="Close">Close</button>
+    <div class="lb-inner">
+      <img class="lb-img" id="lb-img" src="" alt="" />
+      <div class="lb-bar">
+        <button class="lb-btn" type="button" id="lb-prev">Prev</button>
+        <span id="lb-caption"></span>
+        <button class="lb-btn" type="button" id="lb-next">Next</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const slides = [
+        { src: "chicago2026-img/01-itinerary.jpg", label: "01 \u00b7 Itinerary", alt: "Chicago itinerary slide" },
+        { src: "chicago2026-img/02-map.jpg", label: "02 \u00b7 Downtown Map", alt: "Chicago downtown map slide" },
+        { src: "chicago2026-img/03-bites.jpg", label: "03 \u00b7 Chicago Bites", alt: "Chicago bites collage slide" }
+      ];
+      const lb = document.getElementById("lightbox");
+      const lbImg = document.getElementById("lb-img");
+      const lbCap = document.getElementById("lb-caption");
+      let current = 0;
+
+      function show(idx) {
+        current = (idx + slides.length) % slides.length;
+        const s = slides[current];
+        lbImg.src = s.src;
+        lbImg.alt = s.alt;
+        lbCap.textContent = s.label;
+        lb.classList.add("open");
+        document.body.style.overflow = "hidden";
+      }
+
+      function close() {
+        lb.classList.remove("open");
+        document.body.style.overflow = "";
+      }
+
+      document.querySelectorAll(".slide-trigger").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          show(Number(btn.dataset.index));
+        });
+      });
+
+      document.getElementById("lb-close").addEventListener("click", close);
+      document.getElementById("lb-prev").addEventListener("click", function (e) {
+        e.stopPropagation();
+        show(current - 1);
+      });
+      document.getElementById("lb-next").addEventListener("click", function (e) {
+        e.stopPropagation();
+        show(current + 1);
+      });
+      lb.addEventListener("click", function (e) {
+        if (e.target === lb) close();
+      });
+      document.addEventListener("keydown", function (e) {
+        if (!lb.classList.contains("open")) return;
+        if (e.key === "Escape") close();
+        if (e.key === "ArrowLeft") show(current - 1);
+        if (e.key === "ArrowRight") show(current + 1);
+      });
+    })();
+  </script>
+</body>
+</html>
