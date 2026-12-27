@@ -774,6 +774,75 @@
       vertical-align: 1px;
     }
 
+    /* Sunday Day Brief Card + Media */
+    .sun-brief-grid {
+      max-width: 900px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+      gap: 20px;
+      align-items: start;
+    }
+    .sun-card-frame {
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      border-radius: 12px;
+      padding: 10px;
+      box-shadow: 0 10px 26px rgba(20, 41, 66, 0.08);
+    }
+    .sun-card-frame img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 7px;
+    }
+    .sun-media-col {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .media-card {
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      border-radius: 12px;
+      padding: 15px 16px;
+    }
+    .media-kicker {
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--sun);
+      margin-bottom: 4px;
+    }
+    .media-title {
+      font-family: var(--serif);
+      font-size: 25px;
+      font-weight: 650;
+      color: var(--ink);
+      line-height: 1.15;
+      margin-bottom: 8px;
+    }
+    .media-sub {
+      font-size: 13.5px;
+      color: var(--slate);
+      margin-bottom: 12px;
+      line-height: 1.44;
+    }
+    .brief-video {
+      display: block;
+      width: 100%;
+      border-radius: 8px;
+      background: #101216;
+      aspect-ratio: 16 / 9;
+    }
+    .brief-audio {
+      display: block;
+      width: 100%;
+      height: 44px;
+      margin-top: 6px;
+    }
+
     footer {
       max-width: 900px;
       margin: 48px auto 0;
@@ -811,7 +880,7 @@
         align-items: center;
         text-align: center;
       }
-      .sweet-duet, .extras { grid-template-columns: 1fr; }
+      .sweet-duet, .extras, .sun-brief-grid { grid-template-columns: 1fr; }
     }
     @media (max-width: 680px) {
       /* Bottom thumb-zone navigation */
@@ -929,7 +998,7 @@
       .dl-links {
         width: 100%;
         display: grid;
-        grid-template-columns: repeat(3, minmax(0, 1fr));
+        grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 8px;
       }
       .dl-links a {
@@ -953,6 +1022,7 @@
     <div class="topnav-inner">
       <div class="nav-links">
         <a href="#itinerary">Itinerary</a>
+        <a href="#sunday-plan">Sun 27</a>
         <a href="#map">Map</a>
         <a href="#bites">Bites</a>
         <a href="#practical">Flex</a>
@@ -1098,13 +1168,13 @@
             <line x1="18.7" y1="5.3" x2="16.9" y2="7.1"/>
             <line x1="7.1" y1="16.9" x2="5.3" y2="18.7"/>
           </g>
-        </svg><span>5° / −2°C · Sunny</span></div>
+        </svg><span>6° / 0°C · Sunny PM</span></div>
         </div>
       </div>
       <div class="it-desc">
-        <div class="it-l1">Riverwalk<span class="sep">&middot;</span><a class="venue-link" href="https://mcachicago.org/" target="_blank" rel="noopener">MCA Chicago</a></div>
+        <div class="it-l1"><a class="venue-link" href="https://mcachicago.org/" target="_blank" rel="noopener">MCA Chicago</a><span class="sep">&middot;</span><a class="venue-link" href="https://bigshoulderscoffee.com/" target="_blank" rel="noopener">Big Shoulders Coffee</a><span class="sep">&middot;</span>Lake Michigan</div>
         <div class="it-l2"><span class="it-time" style="color:#276B5A;" title="Reserved"><svg class="st-ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-label="Reserved"><rect x="2" y="3.5" width="12" height="10.5" rx="1.8"/><line x1="5" y1="1.8" x2="5" y2="4.5"/><line x1="11" y1="1.8" x2="11" y2="4.5"/><path d="M5.5 9.2l1.8 1.8 3.4-3.6"/></svg>7:30 pm</span><span class="sep">&middot;</span><a class="venue-link" href="https://www.google.com/maps/search/?api=1&amp;query=Elske+1350+W+Randolph+St+Chicago" target="_blank" rel="noopener">Elske</a><svg class="michelin" viewBox="-11.5 -11.5 23 23" aria-label="1 Michelin star" role="img"><path d="M -1.986,-3.441 A 3.40,3.40 0 1,1 1.986,-3.441 A 3.40,3.40 0 1,1 3.973,0.000 A 3.40,3.40 0 1,1 1.986,3.441 A 3.40,3.40 0 1,1 -1.986,3.441 A 3.40,3.40 0 1,1 -3.973,0.000 A 3.40,3.40 0 1,1 -1.986,-3.441 Z" fill="none" stroke="#C42432" stroke-width="1.65" stroke-linejoin="round" /><circle cx="0" cy="0" r="1.45" fill="#C42432" /></svg><span class="sep">&middot;</span>Modern Danish, West Loop</div>
-        <div class="it-l3"><span class="badge free"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="1.8" y="3.5" width="12.4" height="9" rx="1.6"/><line x1="1.8" y1="6.8" x2="14.2" y2="6.8"/><line x1="4.5" y1="10" x2="8.2" y2="10"/></svg>MCA: SJMA Free</span> Sunniest day for Riverwalk &middot; MCA closed Mon &middot; Optional: Beatrix River North brunch</div>
+        <div class="it-l3"><span class="badge free"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="1.8" y="3.5" width="12.4" height="9" rx="1.6"/><line x1="1.8" y1="6.8" x2="14.2" y2="6.8"/><line x1="4.5" y1="10" x2="8.2" y2="10"/></svg>MCA: SJMA Free</span> 10:15&nbsp;am MCA &rarr; Noon coffee (858 N State) &rarr; 2:15&ndash;4:25&nbsp;pm North Ave Pier golden hour (0% rain) &rarr; 4:40&ndash;7&nbsp;pm hotel recharge &rarr; <a class="venue-link" href="#sunday-plan">Day card &amp; brief &darr;</a></div>
       </div>
     </div>
     
@@ -1198,6 +1268,46 @@
         <div class="it-legend">
           <span><svg class="st-ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3.5" width="12" height="10.5" rx="1.8"/><line x1="5" y1="1.8" x2="5" y2="4.5"/><line x1="11" y1="1.8" x2="11" y2="4.5"/><path d="M5.5 9.2l1.8 1.8 3.4-3.6"/></svg> Reserved</span>
           <span><svg class="st-ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9.2" cy="3.1" r="1.3"/><path d="M6.3 14l1.4-4.2 2.1 1.6v2.6M7.7 9.8l1.2-3.4-2.1 1.1-1.3 1.7M8.9 6.4l2.2 1.2 1.4-.7"/></svg> Walk-in</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="sunday-plan" class="section-space">
+      <div class="sec-head">
+        <h2 class="sec-title">SUNDAY, DEC 27</h2>
+        <svg class="stars-bar" viewBox="0 0 420 34" aria-hidden="true"><line x1="0" y1="5" x2="420" y2="5" stroke="#86AECC" stroke-width="1.5" stroke-opacity="0.88"/><polygon points="154.00,8.50 155.62,14.20 161.36,12.75 157.23,17.00 161.36,21.25 155.62,19.80 154.00,25.50 152.38,19.80 146.64,21.25 150.77,17.00 146.64,12.75 152.38,14.20" fill="#C0523A" /><polygon points="191.30,8.50 192.92,14.20 198.66,12.75 194.53,17.00 198.66,21.25 192.92,19.80 191.30,25.50 189.69,19.80 183.94,21.25 188.07,17.00 183.94,12.75 189.69,14.20" fill="#C0523A" /><polygon points="228.70,8.50 230.31,14.20 236.06,12.75 231.93,17.00 236.06,21.25 230.31,19.80 228.70,25.50 227.08,19.80 221.34,21.25 225.47,17.00 221.34,12.75 227.08,14.20" fill="#C0523A" /><polygon points="266.00,8.50 267.62,14.20 273.36,12.75 269.23,17.00 273.36,21.25 267.62,19.80 266.00,25.50 264.38,19.80 258.64,21.25 262.77,17.00 258.64,12.75 264.38,14.20" fill="#C0523A" /><line x1="0" y1="29" x2="420" y2="29" stroke="#86AECC" stroke-width="1.5" stroke-opacity="0.88"/></svg>
+        <p class="sec-sub">Day Card, Narrated Video Brief &amp; Walk-and-Listen Audio</p>
+      </div>
+
+      <div class="sun-brief-grid">
+        <div class="sun-card-frame">
+          <a href="chicago2026-img/04-sunday-dec27.jpg" target="_blank" rel="noopener" aria-label="Open full-resolution Sunday Dec 27 itinerary card">
+            <img src="chicago2026-img/04-sunday-dec27.jpg" alt="Sunday Dec 27 Chicago itinerary card" loading="lazy" />
+          </a>
+        </div>
+
+        <div class="sun-media-col">
+          <div class="media-card">
+            <div class="media-kicker">Narrated Video Brief &middot; 1:50</div>
+            <h3 class="media-title">Sunday Walkthrough</h3>
+            <p class="media-sub">MCA Chicago (X100VI) &rarr; Big Shoulders noon coffee &rarr; 1&nbsp;pm camera swap &rarr; Lake Michigan golden hour (2:15&ndash;4:25&nbsp;pm, 0% rain) &rarr; hotel recharge &rarr; Elske.</p>
+            <video class="brief-video" controls playsinline preload="metadata" poster="chicago2026-img/guide/sun-poster.jpg">
+              <source src="chicago2026-img/sunday-dec27-brief.mp4" type="video/mp4" />
+            </video>
+            <div class="bite-actions" style="margin-top:10px;">
+              <a class="action-link" href="chicago2026-img/04-sunday-dec27.jpg" target="_blank" rel="noopener">Full Card JPG &nearr;</a>
+              <a class="action-link" href="chicago2026-img/sunday-dec27-brief.mp4" target="_blank" rel="noopener">Open Video &nearr;</a>
+            </div>
+          </div>
+
+          <div class="media-card">
+            <div class="media-kicker">Audio Only &middot; Pocket Listening</div>
+            <h3 class="media-title">Walk-and-Listen Voice Brief</h3>
+            <p class="media-sub">Same Gemini-narrated briefing in stereo M4A so you can hit play and lock your phone while heading out.</p>
+            <audio class="brief-audio" controls preload="metadata">
+              <source src="chicago2026-img/sunday-dec27-brief.m4a" type="audio/mp4" />
+            </audio>
+          </div>
         </div>
       </div>
     </section>
@@ -1509,6 +1619,7 @@
         <div class="extra-box">
           <h3>Specialty Coffee (On Your Walks)</h3>
           <ul class="extra-list">
+            <li><strong><a class="venue-link" href="https://bigshoulderscoffee.com/" target="_blank" rel="noopener">Big Shoulders Coffee</a></strong> &mdash; 858 N State St (Gold Coast) <span class="extra-note">&middot; 6-min walk west of MCA, Sun 7&nbsp;am&ndash;5&nbsp;pm (single-origin Origami pour-over &amp; espresso)</span></li>
             <li><strong><a class="venue-link" href="https://www.intelligentsia.com/" target="_blank" rel="noopener">Intelligentsia</a></strong> &mdash; 53 E Randolph St <span class="extra-note">&middot; 7-min walk, daily 6:30&nbsp;am&ndash;7&nbsp;pm (en route to Tiffany Dome / Art Inst)</span></li>
             <li><strong><a class="venue-link" href="https://www.sawadacoffee.com/" target="_blank" rel="noopener">Sawada Coffee</a></strong> &mdash; 112 N Green St <span class="extra-note">&middot; 2 min from Au Cheval, daily 8&nbsp;am&ndash;4&nbsp;pm (Military Latte)</span></li>
             <li><strong><a class="venue-link" href="https://caffeumbria.com/" target="_blank" rel="noopener">Caffe Umbria</a></strong> &mdash; 346 N Clark St <span class="extra-note">&middot; 10-min walk, near Xoco &amp; Lou Malnati&rsquo;s</span></li>
@@ -1532,6 +1643,7 @@
         <a href="chicago2026-img/01-itinerary.jpg" target="_blank" rel="noopener">01 Itinerary JPG</a>
         <a href="chicago2026-img/02-map.jpg" target="_blank" rel="noopener">02 Map JPG</a>
         <a href="chicago2026-img/03-bites.jpg" target="_blank" rel="noopener">03 Bites JPG</a>
+        <a href="chicago2026-img/04-sunday-dec27.jpg" target="_blank" rel="noopener">04 Sunday JPG</a>
       </div>
     </footer>
   </main>
